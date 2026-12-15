@@ -83,7 +83,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   var targets = document.querySelectorAll(
-    ".section-head, .pkg-card, .card, .activity-card, .guide-card, .testimonial-card, .why-item, .founder-card, .value-item, .gallery-grid > *, .faq-item"
+    ".v2-it, .v2-guide, .v2-grid3 figure, .v2-stat, .v2-jr-item, .v2-why > div, .section-head, .pkg-card, .card, .activity-card, .guide-card, .testimonial-card, .why-item, .founder-card, .value-item, .gallery-grid > *, .faq-item"
   );
   if (!targets.length) return;
   document.documentElement.classList.add("js-reveal");
@@ -135,4 +135,57 @@ document.addEventListener("DOMContentLoaded", function () {
   // preload the second slide once the page is idle
   window.addEventListener("load", function () { if (slides[1]) slides[1].loading = "eager"; });
   restart();
+})();
+
+// ===== V2 home interactions =====
+(function () {
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Hero slideshow with arrows and counter
+  var hero = document.querySelector(".v2-hero");
+  if (hero) {
+    var slides = hero.querySelectorAll(".v2-hero-slides img");
+    var cap = hero.querySelector(".v2-hero-caption");
+    var cur = hero.querySelector(".v2-hero-count .cur");
+    var i = 0, timer;
+    var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+    var show = function (n) {
+      slides[i].classList.remove("is-active");
+      i = (n + slides.length) % slides.length;
+      var im = slides[i];
+      if (im.loading === "lazy") im.loading = "eager";
+      im.classList.add("is-active");
+      if (cap) cap.textContent = im.getAttribute("data-caption") || "";
+      if (cur) cur.textContent = pad(i + 1);
+    };
+    var restart = function () { clearInterval(timer); if (!reduce) timer = setInterval(function () { show(i + 1); }, 6500); };
+    var p = hero.querySelector(".v2-arrow.prev"), nx = hero.querySelector(".v2-arrow.next");
+    if (p) p.addEventListener("click", function () { show(i - 1); restart(); });
+    if (nx) nx.addEventListener("click", function () { show(i + 1); restart(); });
+    window.addEventListener("load", function () { slides.forEach(function (s) { s.loading = "eager"; }); });
+    restart();
+  }
+  // Destination panels: open on hover / focus (desktop)
+  var panels = document.querySelectorAll(".v2-panel");
+  var wide = window.matchMedia("(min-width: 901px)");
+  panels.forEach(function (pn) {
+    var open = function () {
+      if (!wide.matches) return;
+      panels.forEach(function (o) { o.classList.toggle("is-open", o === pn); });
+    };
+    pn.addEventListener("mouseenter", open);
+    pn.addEventListener("focus", open);
+  });
+  // Testimonials
+  var quotes = document.querySelectorAll(".v2-quote");
+  var dots = document.querySelectorAll(".v2-dots button");
+  if (quotes.length) {
+    var q = 0, qt;
+    var go = function (n) {
+      quotes[q].classList.remove("is-active"); if (dots[q]) dots[q].classList.remove("is-active");
+      q = (n + quotes.length) % quotes.length;
+      quotes[q].classList.add("is-active"); if (dots[q]) dots[q].classList.add("is-active");
+    };
+    dots.forEach(function (d, n) { d.addEventListener("click", function () { go(n); clearInterval(qt); }); });
+    if (!reduce) qt = setInterval(function () { go(q + 1); }, 8000);
+  }
 })();
