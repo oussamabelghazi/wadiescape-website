@@ -1330,7 +1330,7 @@ h1 em, h2 em, h3 em { font-weight: 500; }
 
 /* Photo banners on inner pages */
 .page-hero.has-photo { position: relative; padding: 150px 0 96px; border-bottom: 0; color: #fff;
-  background: linear-gradient(180deg, rgba(10,30,30,0.35) 0%, rgba(10,30,30,0.25) 45%, rgba(10,30,30,0.7) 100%), var(--hero-bg) center / cover no-repeat, #0b2f2f; }
+  background: linear-gradient(180deg, rgba(10,30,30,0.5) 0%, rgba(10,30,30,0.48) 50%, rgba(10,30,30,0.72) 100%), var(--hero-bg) center / cover no-repeat, #0b2f2f; }
 .page-hero.has-photo h1, .page-hero.has-photo p, .page-hero.has-photo .eyebrow { color: #fff; text-shadow: 0 2px 24px rgba(0,0,0,0.3); }
 .page-hero.has-photo p { color: rgba(255,255,255,0.94); }
 .page-hero.has-photo h1 em { color: #f1c27a; }
