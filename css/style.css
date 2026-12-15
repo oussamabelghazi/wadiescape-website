@@ -1336,3 +1336,12 @@ h1 em, h2 em, h3 em { font-weight: 500; }
 .page-hero.has-photo h1 em { color: #f1c27a; }
 .page-hero.has-photo a { color: #fff; }
 @media (max-width: 700px) { .page-hero.has-photo { padding: 110px 0 64px; } }
+
+/* Hotfix 16 déc. : footer readable again */
+.site-footer, .site-footer p, .site-footer li { color: rgba(246, 239, 227, 0.88); }
+.site-footer a { color: rgba(246, 239, 227, 0.92); }
+.site-footer a:hover { color: #fff; }
+.site-footer h4 { color: #fff; }
+.site-footer .footer-bottom, .site-footer .footer-bottom span { color: rgba(246, 239, 227, 0.75); }
+.site-footer .contact-pill { color: #1b1712; }
+@media (max-width: 760px) { .mosaic { grid-template-columns: 1fr 1fr; } .mosaic figure.tall, .mosaic figure.wide { grid-column: auto; grid-row: auto; } }
