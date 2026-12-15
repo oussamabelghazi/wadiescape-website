@@ -1292,3 +1292,47 @@ details { border-bottom: 1px solid var(--line); }
 
 /* Scroll reveal kept, softer */
 .reveal { transition-duration: 1s !important; }
+
+/* =====================================================================
+   REFONTE — LISIBILITÉ & LOGO (16 déc. 2026)
+   ===================================================================== */
+/* Logo in its own colours: solid header everywhere, no transparent overlay */
+body.home .site-header { position: sticky; top: 0; background: rgba(251, 248, 242, 0.97); border-bottom-color: var(--line); }
+body.home .site-header:not(.scrolled) .brand,
+body.home .site-header:not(.scrolled) .main-nav a:not(.btn) { color: var(--teal-dark); }
+body.home .site-header:not(.scrolled) .brand img { filter: none; }
+body.home .site-header:not(.scrolled) .nav-toggle span { background: var(--teal-dark); }
+.hero { min-height: calc(100vh - 86px); min-height: calc(100svh - 86px); }
+.hero-content { padding-top: 0; }
+
+/* Readability: larger, darker body text; sturdier headings; less letter-spacing */
+body { font-size: 1.0625rem; line-height: 1.7; color: #221d17; }
+p, li { color: #2e2820; }
+h1, h2 { font-weight: 500; letter-spacing: -0.015em; }
+h3, h4 { font-weight: 600; }
+h1 em, h2 em, h3 em { font-weight: 500; }
+.lead, .section-head p, .intro-text p { color: #3a342b; }
+.eyebrow { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; }
+.main-nav a:not(.btn) { font-size: 0.86rem; font-weight: 600; letter-spacing: 0.06em; }
+.btn { font-size: 0.86rem; font-weight: 700; letter-spacing: 0.08em; }
+.stat strong { font-weight: 500; }
+.stat span { font-size: 0.9rem; font-weight: 700; letter-spacing: 0.08em; }
+.stat small { font-family: var(--font-body); font-style: normal; font-size: 0.9rem; }
+.exp-text p { font-size: 0.98rem; }
+.journey h3 { font-size: 0.8rem; letter-spacing: 0.12em; font-weight: 700; }
+.journey p { font-weight: 500; }
+.journey p small { font-size: 0.95rem; color: #4a4338; }
+.editorial-list li b { font-family: var(--font-body); font-style: normal; font-weight: 700; }
+.testimonial-card p { font-style: normal; font-size: 1.08rem; }
+.mosaic figcaption, .hero-caption { font-size: 0.78rem; letter-spacing: 0.12em; font-weight: 600; }
+.card p, .pkg-card p, .guide-card p { font-size: 1rem; color: #3a342b; }
+.site-footer, .site-footer p, .site-footer a { font-size: 0.95rem; }
+
+/* Photo banners on inner pages */
+.page-hero.has-photo { position: relative; padding: 150px 0 96px; border-bottom: 0; color: #fff;
+  background: linear-gradient(180deg, rgba(10,30,30,0.35) 0%, rgba(10,30,30,0.25) 45%, rgba(10,30,30,0.7) 100%), var(--hero-bg) center / cover no-repeat, #0b2f2f; }
+.page-hero.has-photo h1, .page-hero.has-photo p, .page-hero.has-photo .eyebrow { color: #fff; text-shadow: 0 2px 24px rgba(0,0,0,0.3); }
+.page-hero.has-photo p { color: rgba(255,255,255,0.94); }
+.page-hero.has-photo h1 em { color: #f1c27a; }
+.page-hero.has-photo a { color: #fff; }
+@media (max-width: 700px) { .page-hero.has-photo { padding: 110px 0 64px; } }
