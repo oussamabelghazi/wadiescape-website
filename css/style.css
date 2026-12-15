@@ -598,7 +598,7 @@ video.ph-wide, video.ph-square, video.ph-portrait, video.ph-banner, video.ph-vid
   grid-template-columns: 1fr 1fr;
   gap: 20px;
 }
-.form-field { display: flex; flex-direction: column; gap: 6px; }
+.form-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .form-field.full { grid-column: 1 / -1; }
 .form-field label { font-weight: 600; font-size: 0.9rem; color: var(--teal); }
 .form-field input,
@@ -611,6 +611,8 @@ video.ph-wide, video.ph-square, video.ph-portrait, video.ph-banner, video.ph-vid
   border-radius: 8px;
   background: var(--cream);
   color: var(--ink);
+  width: 100%;
+  min-width: 0;
 }
 .form-field input:focus,
 .form-field select:focus,
