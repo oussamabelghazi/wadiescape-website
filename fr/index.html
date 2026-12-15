@@ -110,7 +110,7 @@
 }
 </script>
 </head>
-<body>
+<body class="home">
 
 <header class="site-header">
   <div class="container">
@@ -138,29 +138,41 @@
 <main>
 
   <section class="hero">
-    <div class="hero-media">
-      <video class="hero-photo" autoplay muted loop playsinline poster="../assets/images/hero-coast-cliffs.webp">
-        <source src="../assets/images/hero-video.mp4" type="video/mp4">
-        <img class="hero-photo" src="../assets/images/hero-coast-cliffs.webp" alt="Falaises côtières et montagnes qui rejoignent la mer à Oman au coucher du soleil">
-      </video>
+    <div class="hero-slides" aria-hidden="false">
+      <img data-caption="Wahiba Sands" class="is-active" src="../assets/images/oman/oman-wahiba-dunes-walker.webp" srcset="../assets/images/oman/oman-wahiba-dunes-walker-sm.webp 900w, ../assets/images/oman/oman-wahiba-dunes-walker.webp 2000w" sizes="100vw" alt="Marche dans les dunes du Wahiba à l'heure dorée" fetchpriority="high" decoding="async">
+      <img data-caption="Jebel Shams" src="../assets/images/oman/oman-jebel-shams-canyon.webp" srcset="../assets/images/oman/oman-jebel-shams-canyon-sm.webp 900w, ../assets/images/oman/oman-jebel-shams-canyon.webp 2000w" sizes="100vw" alt="Homme en tenue traditionnelle au-dessus du canyon du Jebel Shams" loading="lazy" decoding="async">
+      <img data-caption="Musandam" src="../assets/images/oman/oman-musandam-dhow.webp" srcset="../assets/images/oman/oman-musandam-dhow-sm.webp 900w, ../assets/images/oman/oman-musandam-dhow.webp 2000w" sizes="100vw" alt="Boutre traditionnel dans les fjords du Musandam" loading="lazy" decoding="async">
+      <img data-caption="Balad Sayt" src="../assets/images/oman/oman-balad-sayt-village.webp" srcset="../assets/images/oman/oman-balad-sayt-village-sm.webp 900w, ../assets/images/oman/oman-balad-sayt-village.webp 2000w" sizes="100vw" alt="Village en terre de Balad Sayt au-dessus de ses jardins en terrasses" loading="lazy" decoding="async">
+      <img data-caption="Wadi Bani Khalid" src="../assets/images/oman/oman-wadi-bani-khalid-swim.webp" srcset="../assets/images/oman/oman-wadi-bani-khalid-swim-sm.webp 900w, ../assets/images/oman/oman-wadi-bani-khalid-swim.webp 2000w" sizes="100vw" alt="Baignade dans le canyon turquoise du Wadi Bani Khalid" loading="lazy" decoding="async">
     </div>
     <div class="container">
       <div class="hero-content">
-        <span class="eyebrow">Voyages sur mesure · Oman</span>
-        <h1>Le meilleur de la nature d'Oman</h1>
-        <p class="lead">Des hôtels sélectionnés, de vraies aventures et une équipe sur place qui connaît Oman sur le bout des doigts.</p>
+        <span class="eyebrow">Voyages sur mesure · Sultanat d'Oman</span>
+        <h1>Le meilleur de la <em>nature d'Oman</em></h1>
+        <p class="lead">Des voyages privés et sur mesure entre wadis, montagnes, désert et littoral, avec une équipe sur place qui connaît Oman sur le bout des doigts.</p>
         <div class="hero-actions">
-          <a href="contact" class="btn btn-primary">Préparer votre escapade →</a>
-          <a href="circuits-oman" class="btn btn-outline" style="border-color:#F6EFE3; color:#F6EFE3;">Voir les circuits</a>
+          <a href="contact" class="btn btn-primary">Préparer votre escapade</a>
+          <a href="circuits-oman" class="btn btn-light">Voir les circuits</a>
         </div>
       </div>
     </div>
+    <p class="hero-caption">Wahiba Sands</p>
+    <div class="hero-dots" role="group" aria-label="Photos"></div>
   </section>
 
   <section class="section-tight">
-    <div class="container section-head">
-      <h2>Oman, conçu autour de vous</h2>
-      <p>Wadi Escape crée des voyages sur mesure à travers Oman, des rivières de canyon aux nuits dans le désert, jusqu'à la plongée de classe mondiale. Chaque itinéraire est construit autour de vous, avec une équipe locale qui vit et respire ce pays.</p>
+    <div class="container">
+      <div class="intro-text">
+        <span class="eyebrow">Wadi Escape</span>
+        <h2>Oman, <em>conçu autour de vous</em></h2>
+        <p>Nous créons des voyages privés à travers Oman, des rivières de canyon aux villages de montagne, des nuits dans le désert aux journées en mer. Chaque itinéraire suit votre rythme, avec une équipe locale qui l'organise, conduit et guide avec vous.</p>
+      </div>
+      <div class="stats-row">
+        <div class="stat"><strong>4</strong><span>Circuits signature</span><small>entièrement modulables</small></div>
+        <div class="stat"><strong>4–11</strong><span>Jours</span><small>ou 100 % sur mesure</small></div>
+        <div class="stat"><strong>100 %</strong><span>Privé</span><small>jamais en groupe</small></div>
+        <div class="stat"><strong>FR · EN</strong><span>Organisation</span><small>une équipe à Oman</small></div>
+      </div>
     </div>
   </section>
 
@@ -173,7 +185,7 @@
       </div>
       <div class="card-grid card-grid-4">
         <a href="circuits-oman#muscat-escape" class="card">
-          <img class="ph-wide" src="../assets/images/package-muscat-escape.webp" alt="Grande Mosquée du Sultan Qaboos à Mascate" loading="lazy">
+          <img class="ph-wide" src="../assets/images/oman/oman-grand-mosque-sm.webp" alt="Grande Mosquée du Sultan Qaboos à Mascate" loading="lazy">
           <div class="card-body">
             <span class="card-tag">4J / 3N</span>
             <h3>Muscat Escape</h3>
@@ -191,7 +203,7 @@
           </div>
         </a>
         <a href="circuits-oman#desert-mountains" class="card">
-          <img class="ph-wide" src="../assets/images/package-desert-mountains.webp" alt="Spectaculaire canyon de montagne à l'intérieur d'Oman" loading="lazy">
+          <img class="ph-wide" src="../assets/images/oman/oman-jebel-shams-canyon-sm.webp" alt="Spectaculaire canyon de montagne à l'intérieur d'Oman" loading="lazy">
           <div class="card-body">
             <span class="card-tag">8J / 7N</span>
             <h3>Desert &amp; Mountains Adventure</h3>
@@ -212,41 +224,53 @@
     </div>
   </section>
 
-  <section style="background:var(--cream-dark);">
+  <section>
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Expériences</span>
-        <h2>Ce que vous allez vivre</h2>
+        <h2>Ce que vous allez <em>vivre</em></h2>
       </div>
-      <div class="card-grid card-grid-4">
-        <a href="activites-oman#water-coast" class="card">
-          <img class="ph-square" src="../assets/images/activity-dolphin-cruise.webp" alt="Deux plongeurs faisant le signe OK sous l'eau au large d'Oman" loading="lazy">
-          <div class="card-body">
-            <h3 style="font-size:1.05rem;">Mer &amp; littoral</h3>
-            <p>Croisières avec dauphins, snorkeling, wakeboard, kayak et escapades sur la plage.</p>
-          </div>
+      <div class="exp-grid">
+        <a href="activites-oman#water-coast" class="exp-tile">
+          <img src="../assets/images/oman/oman-musandam-dolphins.webp" srcset="../assets/images/oman/oman-musandam-dolphins-sm.webp 900w, ../assets/images/oman/oman-musandam-dolphins.webp 2000w" sizes="(max-width: 960px) 50vw, 25vw" alt="Dauphins nageant près d'un boutre dans les fjords du Musandam" loading="lazy" decoding="async">
+          <div class="exp-text"><h3>Mer &amp; littoral</h3><p>Croisières avec dauphins, snorkeling, wakeboard, kayak et escapades sur la plage.</p></div>
         </a>
-        <a href="activites-oman#mountains-wadis" class="card">
-          <img class="ph-square" src="../assets/images/activity-wadi-hiking.webp" alt="Bassin turquoise d'un wadi avec oasis de palmiers, entouré de roche de canyon" loading="lazy">
-          <div class="card-body">
-            <h3 style="font-size:1.05rem;">Montagnes &amp; wadis</h3>
-            <p>Bassins de canyon, sentiers de montagne et une nuit à Jabal Akhdar.</p>
-          </div>
+        <a href="activites-oman#mountains-wadis" class="exp-tile">
+          <img src="../assets/images/oman/oman-wadi-bani-khalid-swim.webp" srcset="../assets/images/oman/oman-wadi-bani-khalid-swim-sm.webp 900w, ../assets/images/oman/oman-wadi-bani-khalid-swim.webp 2000w" sizes="(max-width: 960px) 50vw, 25vw" alt="Nageur dans le canyon turquoise du Wadi Bani Khalid" loading="lazy" decoding="async">
+          <div class="exp-text"><h3>Montagnes &amp; wadis</h3><p>Bassins de canyon, sentiers de montagne et une nuit à Jabal Akhdar.</p></div>
         </a>
-        <a href="activites-oman#desert" class="card">
-          <img class="ph-square" src="../assets/images/activity-wahiba-sands.webp" alt="Guide bédouin menant un chameau à travers les dunes du désert du Wahiba" loading="lazy">
-          <div class="card-body">
-            <h3 style="font-size:1.05rem;">Désert</h3>
-            <p>Le désert du Wahiba et Barr Al Hikman, en excursion d'une journée ou sous les étoiles.</p>
-          </div>
+        <a href="activites-oman#desert" class="exp-tile">
+          <img src="../assets/images/oman/oman-wahiba-dunes.webp" srcset="../assets/images/oman/oman-wahiba-dunes-sm.webp 900w, ../assets/images/oman/oman-wahiba-dunes.webp 2000w" sizes="(max-width: 960px) 50vw, 25vw" alt="Coucher de soleil sur les dunes du Wahiba" loading="lazy" decoding="async">
+          <div class="exp-text"><h3>Désert</h3><p>Le Wahiba et Barr Al Hikman, de jour ou sous les étoiles.</p></div>
         </a>
-        <a href="activites-oman#culture" class="card">
-          <img class="ph-square" src="../assets/images/activity-nizwa-heritage.webp" alt="Dôme et minaret emblématiques du fort de Nizwa" loading="lazy">
-          <div class="card-body">
-            <h3 style="font-size:1.05rem;">Culture</h3>
-            <p>Les forts, souks et monuments de Nizwa, de Sour et de Mascate.</p>
-          </div>
+        <a href="activites-oman#culture" class="exp-tile">
+          <img src="../assets/images/oman/oman-nizwa-fort-guards.webp" srcset="../assets/images/oman/oman-nizwa-fort-guards-sm.webp 900w, ../assets/images/oman/oman-nizwa-fort-guards.webp 2000w" sizes="(max-width: 960px) 50vw, 25vw" alt="Gardes en tenue traditionnelle dans la cour du fort de Nizwa" loading="lazy" decoding="async">
+          <div class="exp-text"><h3>Culture</h3><p>Nizwa, Sour et Mascate : forts, souks et monuments.</p></div>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERITAGE -->
+  <section style="background:var(--paper-2);">
+    <div class="container">
+      <div class="editorial">
+        <div class="editorial-media">
+          <img src="../assets/images/oman/oman-nizwa-fort-guard.webp" srcset="../assets/images/oman/oman-nizwa-fort-guard-sm.webp 900w, ../assets/images/oman/oman-nizwa-fort-guard.webp 2000w" sizes="(max-width: 800px) 100vw, 50vw" alt="Garde du fort de Nizwa en tenue traditionnelle avec cartouchière" loading="lazy" decoding="async">
+          <img class="inset" src="../assets/images/oman/oman-frankincense-burners.webp" srcset="../assets/images/oman/oman-frankincense-burners-sm.webp 900w, ../assets/images/oman/oman-frankincense-burners.webp 2000w" sizes="(max-width: 800px) 40vw, 20vw" alt="Brûle-encens en terre cuite en vente à Nizwa" loading="lazy" decoding="async">
+        </div>
+        <div class="editorial-text">
+          <span class="eyebrow">Patrimoine vivant</span>
+          <h2>L'Oman des forts, de l'<em>encens</em> et des portes ouvertes</h2>
+          <p>Oman a gardé ses traditions bien vivantes : forts en terre au-dessus des oasis, encens qui fume dans les souks, café et dattes offerts à chaque invité. Nous gardons du temps pour ces moments dans chaque itinéraire, avec des guides locaux.</p>
+          <ul class="editorial-list">
+            <li><b>01</b>Le fort de Nizwa et son vieux souk</li>
+            <li><b>02</b>Le souk de Mutrah et la corniche de Mascate</li>
+            <li><b>03</b>La grande mosquée Sultan Qaboos</li>
+            <li><b>04</b>Les villages de montagne du Hajar, comme Balad Sayt</li>
+          </ul>
+          <a href="activites-oman#culture" class="btn btn-outline">Découvrir la culture</a>
+        </div>
       </div>
     </div>
   </section>
@@ -379,6 +403,40 @@
     </div>
   </section>
 
+  <!-- MOSAIC -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Carnet de voyage</span>
+        <h2>Oman en <em>images</em></h2>
+      </div>
+      <div class="mosaic">
+        <figure class="tall"><img src="../assets/images/oman/oman-grand-mosque.webp" srcset="../assets/images/oman/oman-grand-mosque-sm.webp 900w, ../assets/images/oman/oman-grand-mosque.webp 2000w" sizes="(max-width: 800px) 50vw, 25vw" alt="Cour de la grande mosquée Sultan Qaboos à Mascate" loading="lazy" decoding="async"><figcaption>Mascate</figcaption></figure>
+        <figure class="wide"><img src="../assets/images/oman/oman-shalim-coast.webp" srcset="../assets/images/oman/oman-shalim-coast-sm.webp 900w, ../assets/images/oman/oman-shalim-coast.webp 2000w" sizes="(max-width: 800px) 50vw, 25vw" alt="Lagune turquoise entre falaises calcaires près de Shalim" loading="lazy" decoding="async"><figcaption>Dhofar</figcaption></figure>
+        <figure ><img src="../assets/images/oman/oman-nakhal-fort.webp" srcset="../assets/images/oman/oman-nakhal-fort-sm.webp 900w, ../assets/images/oman/oman-nakhal-fort.webp 2000w" sizes="(max-width: 800px) 50vw, 25vw" alt="Le fort de Nakhal et le drapeau omanais" loading="lazy" decoding="async"><figcaption>Nakhal</figcaption></figure>
+        <figure ><img src="../assets/images/oman/oman-desert-camp.webp" srcset="../assets/images/oman/oman-desert-camp-sm.webp 900w, ../assets/images/oman/oman-desert-camp.webp 2000w" sizes="(max-width: 800px) 50vw, 25vw" alt="Coin salon ombragé et tapis rouges dans un camp du désert" loading="lazy" decoding="async"><figcaption>Camp du désert</figcaption></figure>
+        <figure class="wide"><img src="../assets/images/oman/oman-mutrah.webp" srcset="../assets/images/oman/oman-mutrah-sm.webp 900w, ../assets/images/oman/oman-mutrah.webp 2000w" sizes="(max-width: 800px) 50vw, 25vw" alt="Fort de Mutrah au-dessus du vieux port de Mascate" loading="lazy" decoding="async"><figcaption>Mutrah</figcaption></figure>
+      </div>
+      <p class="text-center mt-lg"><a href="galerie" class="btn btn-outline">Voir la galerie</a></p>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="section-tight">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Préparer le voyage</span>
+        <h2>Venir à <em>Oman</em></h2>
+      </div>
+      <div class="journey">
+        <div><h3>Arrivée</h3><p>Aéroport international de Mascate (MCT)<small>Nous vous accueillons à l'arrivée et gérons tous les transferts.</small></p></div>
+        <div><h3>Meilleure saison</h3><p>D'octobre à avril<small>Journées chaudes, nuits plus fraîches. <a href="meilleure-periode-oman">Mois par mois</a></small></p></div>
+        <div><h3>Entrée</h3><p>Visa pour les Français<small><a href="visa-oman">Lire notre guide visa</a></small></p></div>
+        <div><h3>Durée</h3><p>De 4 à 11 jours<small><a href="combien-de-jours-oman">Combien de jours prévoir ?</a></small></p></div>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section>
     <div class="container" style="max-width:820px;">
@@ -413,11 +471,11 @@
     </div>
   </section>
 
-  <section class="band-teal cta-final">
+  <section class="band-teal cta-final has-photo" style="--cta-bg:url('../assets/images/oman/oman-desert-camp.webp')">
     <div class="container">
-      <h2>Prêt à découvrir Oman autrement ?</h2>
+      <h2>Prêt à découvrir Oman <em>autrement</em> ?</h2>
       <p>Dites-nous ce que vous avez en tête et nous construirons le voyage autour.</p>
-      <a href="contact" class="btn btn-primary">Demandez votre devis gratuit →</a>
+      <a href="contact" class="btn btn-primary">Demandez votre devis gratuit</a>
     </div>
   </section>
 

@@ -109,7 +109,7 @@
 }
 </script>
 </head>
-<body>
+<body class="home">
 
 <header class="site-header">
   <div class="container">
@@ -138,30 +138,42 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-media">
-      <video class="hero-photo" autoplay muted loop playsinline poster="assets/images/hero-coast-cliffs.webp">
-        <source src="assets/images/hero-video.mp4" type="video/mp4">
-        <img class="hero-photo" src="assets/images/hero-coast-cliffs.webp" alt="Coastal cliffs and mountains meeting the sea in Oman at sunset">
-      </video>
+    <div class="hero-slides" aria-hidden="false">
+      <img data-caption="Wahiba Sands" class="is-active" src="assets/images/oman/oman-wahiba-dunes-walker.webp" srcset="assets/images/oman/oman-wahiba-dunes-walker-sm.webp 900w, assets/images/oman/oman-wahiba-dunes-walker.webp 2000w" sizes="100vw" alt="Walking the dunes of Wahiba Sands at golden hour" fetchpriority="high" decoding="async">
+      <img data-caption="Jebel Shams" src="assets/images/oman/oman-jebel-shams-canyon.webp" srcset="assets/images/oman/oman-jebel-shams-canyon-sm.webp 900w, assets/images/oman/oman-jebel-shams-canyon.webp 2000w" sizes="100vw" alt="Man in traditional dress above the canyon of Jebel Shams" loading="lazy" decoding="async">
+      <img data-caption="Musandam" src="assets/images/oman/oman-musandam-dhow.webp" srcset="assets/images/oman/oman-musandam-dhow-sm.webp 900w, assets/images/oman/oman-musandam-dhow.webp 2000w" sizes="100vw" alt="Traditional dhow sailing the fjords of Musandam" loading="lazy" decoding="async">
+      <img data-caption="Balad Sayt" src="assets/images/oman/oman-balad-sayt-village.webp" srcset="assets/images/oman/oman-balad-sayt-village-sm.webp 900w, assets/images/oman/oman-balad-sayt-village.webp 2000w" sizes="100vw" alt="Mud-brick village of Balad Sayt above its terraced palm gardens" loading="lazy" decoding="async">
+      <img data-caption="Wadi Bani Khalid" src="assets/images/oman/oman-wadi-bani-khalid-swim.webp" srcset="assets/images/oman/oman-wadi-bani-khalid-swim-sm.webp 900w, assets/images/oman/oman-wadi-bani-khalid-swim.webp 2000w" sizes="100vw" alt="Swimming through the turquoise canyon of Wadi Bani Khalid" loading="lazy" decoding="async">
     </div>
     <div class="container">
       <div class="hero-content">
-        <span class="eyebrow">Tailor-made travel · Oman</span>
-        <h1>A blend of Oman's nature</h1>
-        <p class="lead">Handpicked hotels, real adventures, and a team on the ground who knows Oman inside out.</p>
+        <span class="eyebrow">Tailor-made journeys · Sultanate of Oman</span>
+        <h1>A blend of <em>Oman's nature</em></h1>
+        <p class="lead">Private, tailor-made trips through wadis, mountains, desert and coast, with a team on the ground who knows Oman inside out.</p>
         <div class="hero-actions">
-          <a href="contact" class="btn btn-primary">Plan Your Escape →</a>
-          <a href="packages" class="btn btn-outline" style="border-color:#F6EFE3; color:#F6EFE3;">See Packages</a>
+          <a href="contact" class="btn btn-primary">Plan your escape</a>
+          <a href="packages" class="btn btn-light">See the itineraries</a>
         </div>
       </div>
     </div>
+    <p class="hero-caption">Wahiba Sands</p>
+    <div class="hero-dots" role="group" aria-label="Photos"></div>
   </section>
 
   <!-- INTRO -->
   <section class="section-tight">
-    <div class="container section-head">
-      <h2>Oman, designed around you</h2>
-      <p>Wadi Escape designs tailor-made trips across Oman, from canyon rivers and desert nights to world-class diving. Every itinerary is built around you, backed by a local team who lives and breathes this country.</p>
+    <div class="container">
+      <div class="intro-text">
+        <span class="eyebrow">Wadi Escape</span>
+        <h2>Oman, <em>designed around you</em></h2>
+        <p>We design private trips across Oman, from canyon rivers and mountain villages to nights in the desert and days on the water. Every itinerary is built around your pace, with a local team who plans, drives and guides it with you.</p>
+      </div>
+      <div class="stats-row">
+        <div class="stat"><strong>4</strong><span>Signature itineraries</span><small>fully adjustable</small></div>
+        <div class="stat"><strong>4–11</strong><span>Days</span><small>or fully custom</small></div>
+        <div class="stat"><strong>100%</strong><span>Private</span><small>never a group tour</small></div>
+        <div class="stat"><strong>FR · EN</strong><span>Planning</span><small>a team in Oman</small></div>
+      </div>
     </div>
   </section>
 
@@ -175,7 +187,7 @@
       </div>
       <div class="card-grid card-grid-4">
         <a href="packages#muscat-escape" class="card">
-          <img class="ph-wide" src="assets/images/package-muscat-escape.webp" alt="Sultan Qaboos Grand Mosque in Muscat" loading="lazy">
+          <img class="ph-wide" src="assets/images/oman/oman-grand-mosque-sm.webp" alt="Sultan Qaboos Grand Mosque in Muscat" loading="lazy">
           <div class="card-body">
             <span class="card-tag">4D / 3N</span>
             <h3>Muscat Escape</h3>
@@ -193,7 +205,7 @@
           </div>
         </a>
         <a href="packages#desert-mountains" class="card">
-          <img class="ph-wide" src="assets/images/package-desert-mountains.webp" alt="Dramatic mountain canyon in Oman's interior" loading="lazy">
+          <img class="ph-wide" src="assets/images/oman/oman-jebel-shams-canyon-sm.webp" alt="Dramatic mountain canyon in Oman's interior" loading="lazy">
           <div class="card-body">
             <span class="card-tag">8D / 7N</span>
             <h3>Desert &amp; Mountains Adventure</h3>
@@ -215,41 +227,53 @@
   </section>
 
   <!-- ACTIVITIES PREVIEW -->
-  <section style="background:var(--cream-dark);">
+  <section>
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Experiences</span>
-        <h2>What you'll experience</h2>
+        <h2>What you'll <em>experience</em></h2>
       </div>
-      <div class="card-grid card-grid-4">
-        <a href="activities#water-coast" class="card">
-          <img class="ph-square" src="assets/images/activity-dolphin-cruise.webp" alt="Two scuba divers giving the OK signal underwater off Oman's coast" loading="lazy">
-          <div class="card-body">
-            <h3 style="font-size:1.05rem;">Water &amp; Coast</h3>
-            <p>Dolphin cruises, snorkeling, wakeboarding, kayaking, and beach escapes.</p>
-          </div>
+      <div class="exp-grid">
+        <a href="activities#water-coast" class="exp-tile">
+          <img src="assets/images/oman/oman-musandam-dolphins.webp" srcset="assets/images/oman/oman-musandam-dolphins-sm.webp 900w, assets/images/oman/oman-musandam-dolphins.webp 2000w" sizes="(max-width: 960px) 50vw, 25vw" alt="Dolphins swimming beside a dhow in the Musandam fjords" loading="lazy" decoding="async">
+          <div class="exp-text"><h3>Water &amp; Coast</h3><p>Dolphin cruises, snorkeling, wakeboarding, kayaking and beach escapes.</p></div>
         </a>
-        <a href="activities#mountains-wadis" class="card">
-          <img class="ph-square" src="assets/images/activity-wadi-hiking.webp" alt="Turquoise wadi pool with a palm oasis, surrounded by canyon rock" loading="lazy">
-          <div class="card-body">
-            <h3 style="font-size:1.05rem;">Mountains &amp; Wadis</h3>
-            <p>Canyon pools, mountain trails, and a night on Jabal Akhdar.</p>
-          </div>
+        <a href="activities#mountains-wadis" class="exp-tile">
+          <img src="assets/images/oman/oman-wadi-bani-khalid-swim.webp" srcset="assets/images/oman/oman-wadi-bani-khalid-swim-sm.webp 900w, assets/images/oman/oman-wadi-bani-khalid-swim.webp 2000w" sizes="(max-width: 960px) 50vw, 25vw" alt="Swimmer in the turquoise canyon of Wadi Bani Khalid" loading="lazy" decoding="async">
+          <div class="exp-text"><h3>Mountains &amp; Wadis</h3><p>Canyon pools, mountain trails and a night on Jabal Akhdar.</p></div>
         </a>
-        <a href="activities#desert" class="card">
-          <img class="ph-square" src="assets/images/activity-wahiba-sands.webp" alt="Bedouin guide leading a camel across the dunes of Wahiba Sands" loading="lazy">
-          <div class="card-body">
-            <h3 style="font-size:1.05rem;">Desert</h3>
-            <p>Wahiba Sands and Barr Al Hikman, day trips or under the stars.</p>
-          </div>
+        <a href="activities#desert" class="exp-tile">
+          <img src="assets/images/oman/oman-wahiba-dunes.webp" srcset="assets/images/oman/oman-wahiba-dunes-sm.webp 900w, assets/images/oman/oman-wahiba-dunes.webp 2000w" sizes="(max-width: 960px) 50vw, 25vw" alt="Sunset over the dunes of Wahiba Sands" loading="lazy" decoding="async">
+          <div class="exp-text"><h3>Desert</h3><p>Wahiba Sands and Barr Al Hikman, by day or under the stars.</p></div>
         </a>
-        <a href="activities#culture" class="card">
-          <img class="ph-square" src="assets/images/activity-nizwa-heritage.webp" alt="Nizwa Fort's iconic dome and minaret" loading="lazy">
-          <div class="card-body">
-            <h3 style="font-size:1.05rem;">Culture</h3>
-            <p>Nizwa, Sur, and Muscat's forts, souks, and city landmarks.</p>
-          </div>
+        <a href="activities#culture" class="exp-tile">
+          <img src="assets/images/oman/oman-nizwa-fort-guards.webp" srcset="assets/images/oman/oman-nizwa-fort-guards-sm.webp 900w, assets/images/oman/oman-nizwa-fort-guards.webp 2000w" sizes="(max-width: 960px) 50vw, 25vw" alt="Traditional guards parading in the courtyard of Nizwa Fort" loading="lazy" decoding="async">
+          <div class="exp-text"><h3>Culture</h3><p>Nizwa, Sur and Muscat: forts, souks and landmarks.</p></div>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERITAGE -->
+  <section style="background:var(--paper-2);">
+    <div class="container">
+      <div class="editorial">
+        <div class="editorial-media">
+          <img src="assets/images/oman/oman-nizwa-fort-guard.webp" srcset="assets/images/oman/oman-nizwa-fort-guard-sm.webp 900w, assets/images/oman/oman-nizwa-fort-guard.webp 2000w" sizes="(max-width: 800px) 100vw, 50vw" alt="Guard of Nizwa Fort in traditional dress with a bandolier" loading="lazy" decoding="async">
+          <img class="inset" src="assets/images/oman/oman-frankincense-burners.webp" srcset="assets/images/oman/oman-frankincense-burners-sm.webp 900w, assets/images/oman/oman-frankincense-burners.webp 2000w" sizes="(max-width: 800px) 40vw, 20vw" alt="Clay frankincense burners for sale in Nizwa" loading="lazy" decoding="async">
+        </div>
+        <div class="editorial-text">
+          <span class="eyebrow">Living heritage</span>
+          <h2>The Oman of forts, <em>frankincense</em> and open doors</h2>
+          <p>Oman has kept its traditions in plain sight: mud-brick forts above palm oases, frankincense smoking in the souks, coffee and dates offered to every guest. We leave time for these moments in every itinerary, with local guides.</p>
+          <ul class="editorial-list">
+            <li><b>01</b>Nizwa Fort and its old souk</li>
+            <li><b>02</b>Mutrah Souq and the Muscat corniche</li>
+            <li><b>03</b>The Sultan Qaboos Grand Mosque</li>
+            <li><b>04</b>Mountain villages of the Hajar, like Balad Sayt</li>
+          </ul>
+          <a href="activities#culture" class="btn btn-outline">Explore culture</a>
+        </div>
       </div>
     </div>
   </section>
@@ -384,6 +408,40 @@
     </div>
   </section>
 
+  <!-- MOSAIC -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Visual journey</span>
+        <h2>Oman in <em>pictures</em></h2>
+      </div>
+      <div class="mosaic">
+        <figure class="tall"><img src="assets/images/oman/oman-grand-mosque.webp" srcset="assets/images/oman/oman-grand-mosque-sm.webp 900w, assets/images/oman/oman-grand-mosque.webp 2000w" sizes="(max-width: 800px) 50vw, 25vw" alt="Courtyard of the Sultan Qaboos Grand Mosque in Muscat" loading="lazy" decoding="async"><figcaption>Muscat</figcaption></figure>
+        <figure class="wide"><img src="assets/images/oman/oman-shalim-coast.webp" srcset="assets/images/oman/oman-shalim-coast-sm.webp 900w, assets/images/oman/oman-shalim-coast.webp 2000w" sizes="(max-width: 800px) 50vw, 25vw" alt="Turquoise lagoon between limestone cliffs near Shalim" loading="lazy" decoding="async"><figcaption>Dhofar</figcaption></figure>
+        <figure ><img src="assets/images/oman/oman-nakhal-fort.webp" srcset="assets/images/oman/oman-nakhal-fort-sm.webp 900w, assets/images/oman/oman-nakhal-fort.webp 2000w" sizes="(max-width: 800px) 50vw, 25vw" alt="Nakhal Fort and the Omani flag" loading="lazy" decoding="async"><figcaption>Nakhal</figcaption></figure>
+        <figure ><img src="assets/images/oman/oman-desert-camp.webp" srcset="assets/images/oman/oman-desert-camp-sm.webp 900w, assets/images/oman/oman-desert-camp.webp 2000w" sizes="(max-width: 800px) 50vw, 25vw" alt="Shaded seating with red carpets in a desert camp" loading="lazy" decoding="async"><figcaption>Desert camp</figcaption></figure>
+        <figure class="wide"><img src="assets/images/oman/oman-mutrah.webp" srcset="assets/images/oman/oman-mutrah-sm.webp 900w, assets/images/oman/oman-mutrah.webp 2000w" sizes="(max-width: 800px) 50vw, 25vw" alt="Mutrah fort above the old port of Muscat" loading="lazy" decoding="async"><figcaption>Mutrah</figcaption></figure>
+      </div>
+      <p class="text-center mt-lg"><a href="gallery" class="btn btn-outline">View the gallery</a></p>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="section-tight">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Plan your trip</span>
+        <h2>Getting to <em>Oman</em></h2>
+      </div>
+      <div class="journey">
+        <div><h3>Arrive</h3><p>Muscat International Airport (MCT)<small>We meet you on arrival and handle every transfer.</small></p></div>
+        <div><h3>Best season</h3><p>October to April<small>Warm days, cooler nights. <a href="best-time-to-visit-oman">Month by month</a></small></p></div>
+        <div><h3>Entry</h3><p>Visa rules for Europeans<small><a href="oman-visa-guide">Read our visa guide</a></small></p></div>
+        <div><h3>How long</h3><p>4 to 11 days<small><a href="how-many-days-in-oman">How many days do you need?</a></small></p></div>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section>
     <div class="container" style="max-width:820px;">
@@ -419,11 +477,11 @@
   </section>
 
   <!-- FINAL CTA -->
-  <section class="band-teal cta-final">
+  <section class="band-teal cta-final has-photo" style="--cta-bg:url('assets/images/oman/oman-desert-camp.webp')">
     <div class="container">
-      <h2>Ready to see Oman differently?</h2>
+      <h2>Ready to see Oman <em>differently</em>?</h2>
       <p>Tell us what you have in mind and we'll build the trip around it.</p>
-      <a href="contact" class="btn btn-primary">Get Your Free Quote →</a>
+      <a href="contact" class="btn btn-primary">Get your free quote</a>
     </div>
   </section>
 
