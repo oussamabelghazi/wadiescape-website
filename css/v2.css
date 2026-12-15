@@ -470,3 +470,10 @@ body:not(.home) main p a:not(.btn), body:not(.home) main li a:not(.btn), .faq-it
 body:not(.home) main p a:not(.btn):hover, body:not(.home) main li a:not(.btn):hover { color: var(--v2-accent-dark); text-decoration-color: currentColor; }
 /* no big empty gap between two plain sections */
 body:not(.home) main > section.section-tight + section:not([style]):not([class*="cta"]):not(.page-hero) { padding-top: 30px; }
+
+/* Hero dots (all screens; main control on phones) */
+.v2-hero-dots { position: absolute; z-index: 3; left: 50%; bottom: 26px; transform: translateX(-50%); display: flex; gap: 8px; }
+.v2-hero-dots button { width: 26px; height: 3px; padding: 0; border: 0; background: rgba(255,255,255,.45); cursor: pointer; transition: background .3s, width .3s; }
+.v2-hero-dots button.is-active { background: #fff; width: 40px; }
+@media (max-width: 760px) { .v2-hero-dots { bottom: 64px; } .v2-hero-count { display: none; } .v2-hero-caption { bottom: 26px; left: 50%; transform: translateX(-50%); white-space: nowrap; } }
+@media (prefers-reduced-motion: reduce) { .v2-hero-slides img { transform: none !important; transition: opacity .8s ease; } }

@@ -140,28 +140,55 @@ document.addEventListener("DOMContentLoaded", function () {
 // ===== V2 home interactions =====
 (function () {
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  // Hero slideshow with arrows and counter
+  // Hero slideshow: autoplay, arrows, dots, swipe (works on phones too)
   var hero = document.querySelector(".v2-hero");
   if (hero) {
     var slides = hero.querySelectorAll(".v2-hero-slides img");
     var cap = hero.querySelector(".v2-hero-caption");
     var cur = hero.querySelector(".v2-hero-count .cur");
+    var dotsWrap = document.createElement("div");
+    dotsWrap.className = "v2-hero-dots";
+    hero.appendChild(dotsWrap);
     var i = 0, timer;
     var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+    var prime = function (im) { if (im && im.loading === "lazy") im.loading = "eager"; };
     var show = function (n) {
       slides[i].classList.remove("is-active");
+      if (dotsWrap.children[i]) dotsWrap.children[i].classList.remove("is-active");
       i = (n + slides.length) % slides.length;
       var im = slides[i];
-      if (im.loading === "lazy") im.loading = "eager";
+      prime(im); prime(slides[(i + 1) % slides.length]);
       im.classList.add("is-active");
+      if (dotsWrap.children[i]) dotsWrap.children[i].classList.add("is-active");
       if (cap) cap.textContent = im.getAttribute("data-caption") || "";
       if (cur) cur.textContent = pad(i + 1);
     };
-    var restart = function () { clearInterval(timer); if (!reduce) timer = setInterval(function () { show(i + 1); }, 6500); };
+    slides.forEach(function (im, n) {
+      var d = document.createElement("button");
+      d.type = "button";
+      d.setAttribute("aria-label", (im.getAttribute("data-caption") || "") + " " + (n + 1) + "/" + slides.length);
+      if (n === 0) d.classList.add("is-active");
+      d.addEventListener("click", function () { show(n); restart(); });
+      dotsWrap.appendChild(d);
+    });
+    var restart = function () {
+      clearInterval(timer);
+      timer = setInterval(function () { if (!document.hidden) show(i + 1); }, 5500);
+    };
     var p = hero.querySelector(".v2-arrow.prev"), nx = hero.querySelector(".v2-arrow.next");
     if (p) p.addEventListener("click", function () { show(i - 1); restart(); });
     if (nx) nx.addEventListener("click", function () { show(i + 1); restart(); });
-    window.addEventListener("load", function () { slides.forEach(function (s) { s.loading = "eager"; }); });
+    // swipe
+    var x0 = null, y0 = null;
+    hero.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    hero.addEventListener("touchend", function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { show(dx < 0 ? i + 1 : i - 1); restart(); }
+      x0 = null;
+    }, { passive: true });
+    prime(slides[1]);
+    window.addEventListener("load", function () { slides.forEach(prime); });
     restart();
   }
   // Destination panels: open on hover / focus (desktop)
