@@ -202,7 +202,7 @@ document.addEventListener("DOMContentLoaded", function () {
     pn.addEventListener("mouseenter", open);
     pn.addEventListener("focus", open);
   });
-  // Testimonials
+  // Testimonials: autoplay, dots and swipe
   var quotes = document.querySelectorAll(".v2-quote");
   var dots = document.querySelectorAll(".v2-dots button");
   if (quotes.length) {
@@ -212,7 +212,19 @@ document.addEventListener("DOMContentLoaded", function () {
       q = (n + quotes.length) % quotes.length;
       quotes[q].classList.add("is-active"); if (dots[q]) dots[q].classList.add("is-active");
     };
-    dots.forEach(function (d, n) { d.addEventListener("click", function () { go(n); clearInterval(qt); }); });
-    if (!reduce) qt = setInterval(function () { go(q + 1); }, 8000);
+    var qrestart = function () { clearInterval(qt); qt = setInterval(function () { if (!document.hidden) go(q + 1); }, 8000); };
+    dots.forEach(function (d, n) { d.addEventListener("click", function () { go(n); qrestart(); }); });
+    var box = document.querySelector(".v2-quotes");
+    var sx = null, sy = null;
+    if (box) {
+      box.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+      box.addEventListener("touchend", function (e) {
+        if (sx === null) return;
+        var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { go(dx < 0 ? q + 1 : q - 1); qrestart(); }
+        sx = null;
+      }, { passive: true });
+    }
+    qrestart();
   }
 })();
