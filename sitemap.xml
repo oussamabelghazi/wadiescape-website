@@ -190,4 +190,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://wadiescape.com/fr/oman-complet-11-jours"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wadiescape.com/ultimate-oman-11-days"/>
   </url>
+  <url>
+    <loc>https://wadiescape.com/legal-notice</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wadiescape.com/legal-notice"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wadiescape.com/fr/mentions-legales"/>
+  </url>
+  <url>
+    <loc>https://wadiescape.com/fr/mentions-legales</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wadiescape.com/legal-notice"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wadiescape.com/fr/mentions-legales"/>
+  </url>
 </urlset>
