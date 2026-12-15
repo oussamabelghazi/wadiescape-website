@@ -447,3 +447,26 @@ form .btn, .contact-form .btn, button.btn { cursor: pointer; }
 .main-nav a:not(.btn) { letter-spacing: .12em; }
 @media (min-width: 901px) and (max-width: 1480px) { .main-nav { gap: 18px; } .site-header .container { padding: 0 28px; gap: 28px; } }
 @media (max-width: 900px) { .site-header .container { padding: 0 20px; } }
+
+/* =====================================================================
+   V2.2 — fixes from Oussama's screenshots (16 déc.)
+   ===================================================================== */
+.main-nav a.btn:hover, .main-nav a.btn.btn-primary:hover, .main-nav a.btn:focus-visible { color: #fff !important; }
+/* buttons inside cards may wrap instead of being cut */
+.pkg-card .btn, .card .btn, .activity-card .btn, .btn-block { white-space: normal; height: auto; min-height: 52px; padding: 14px 18px; line-height: 1.4; width: 100%; }
+.pkg-custom .btn, .band-teal:not(.has-photo) .btn-primary { background: #fff; border-color: #fff; color: var(--v2-ink); }
+.pkg-custom .btn::before { background: var(--v2-accent); }
+.pkg-custom .btn:hover { color: #fff; border-color: var(--v2-accent); }
+/* square, well-framed photos in articles and cards */
+main img { border-radius: 0 !important; }
+.ph-wide, main .container > img, article img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: center; }
+.value-item, .why-item, .founder-card, .guide-card, .faq-item, .includes-item { border-radius: 0 !important; box-shadow: none !important; }
+.value-item { background: #fff; border: 1px solid var(--v2-line); }
+/* links inside text are clearly links */
+body:not(.home) main p a:not(.btn), body:not(.home) main li a:not(.btn), .faq-item a, .v2-faq-item a {
+  color: var(--v2-accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: rgba(181,84,43,.45);
+  transition: text-decoration-color .3s, color .3s;
+}
+body:not(.home) main p a:not(.btn):hover, body:not(.home) main li a:not(.btn):hover { color: var(--v2-accent-dark); text-decoration-color: currentColor; }
+/* no big empty gap between two plain sections */
+body:not(.home) main > section.section-tight + section:not([style]):not([class*="cta"]):not(.page-hero) { padding-top: 30px; }
