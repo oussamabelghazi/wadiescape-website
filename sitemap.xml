@@ -200,4 +200,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://wadiescape.com/legal-notice"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://wadiescape.com/fr/mentions-legales"/>
   </url>
+  <url>
+    <loc>https://wadiescape.com/jebel-shams-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wadiescape.com/jebel-shams-guide"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wadiescape.com/fr/guide-jebel-shams"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wadiescape.com/jebel-shams-guide"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://wadiescape.com/fr/guide-jebel-shams</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wadiescape.com/jebel-shams-guide"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wadiescape.com/fr/guide-jebel-shams"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wadiescape.com/jebel-shams-guide"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
 </urlset>
