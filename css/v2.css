@@ -526,3 +526,8 @@ button.wa-float:focus-visible { outline: 3px solid var(--v2-accent, #D9A441); ou
 .v2-btn:hover::after, .btn:hover::after, .v2-btn:focus-visible::after, .btn:focus-visible::after { width: 18px !important; transform: translateX(6px) !important; }
 .main-nav .btn::after, .main-nav .btn.btn-primary::after, .main-nav .btn:hover::after { width: 12px !important; }
 .main-nav .btn:hover::after { transform: translateX(4px) !important; }
+/* WhatsApp logo instead of the word (footer, contact) */
+.v2-footer-contact > a.wa-line { align-items: center; gap: 10px; }
+.v2-footer-contact > a.wa-line .wa-flags { margin-top: 0; align-self: flex-start; margin-top: 7px; }
+.v2-footer-contact > a.wa-line .wa-ico { flex: none; color: #1fa855; align-self: flex-start; margin-top: 3px; }
+.contact-pill.wa > svg:first-child { color: #1fa855; }
