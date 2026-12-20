@@ -511,3 +511,6 @@ button.wa-float:focus-visible { outline: 3px solid var(--v2-accent, #D9A441); ou
 .wa-option small { display: block; font-size: .8rem; color: #6b6358; margin-top: 2px; }
 .wa-option .wa-flag { width: 22px; height: 15px; }
 @media (max-width: 520px) { .wa-menu { right: 14px; bottom: 80px; } }
+
+/* Packages: itinerary button first, filled; quote button stays outlined */
+.pkg-itinerary-btn { margin: 6px 0 10px; }
