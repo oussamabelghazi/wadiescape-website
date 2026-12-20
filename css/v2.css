@@ -480,3 +480,9 @@ body:not(.home) main > section.section-tight + section:not([style]):not([class*=
 .v2-quotes { touch-action: pan-y; cursor: grab; }
 .v2-dots button { height: 3px; padding: 10px 0; background-clip: content-box; }
 @media (max-width: 760px) { .v2-dots button { width: 36px; } }
+
+/* Flights: one card per departure city, even grid */
+.flight-note { max-width: 860px; }
+.flight-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.flight-option { min-width: 0; padding: 16px 14px; }
+@media (max-width: 640px) { .flight-options { grid-template-columns: repeat(2, 1fr); } .flight-fare { font-size: 1.1rem; } }
