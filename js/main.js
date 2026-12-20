@@ -228,3 +228,24 @@ document.addEventListener("DOMContentLoaded", function () {
     qrestart();
   }
 })();
+
+// WhatsApp chooser: the floating button opens two chats (FR/EN and EN/AR)
+(function () {
+  var btn = document.querySelector(".wa-float");
+  var menu = document.getElementById("wa-menu");
+  if (!btn || !menu) return;
+  var label = btn.getAttribute("aria-label"), closeLabel = btn.getAttribute("data-close") || "Close";
+  function setOpen(open) {
+    menu.hidden = !open;
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.setAttribute("aria-label", open ? closeLabel : label);
+    if (open) { var first = menu.querySelector("a"); if (first) first.focus({ preventScroll: true }); }
+  }
+  btn.addEventListener("click", function (e) { e.stopPropagation(); setOpen(menu.hidden); });
+  document.querySelectorAll(".js-wa-open").forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); setOpen(true); });
+  });
+  document.addEventListener("click", function (e) { if (!menu.hidden && !menu.contains(e.target)) setOpen(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !menu.hidden) { setOpen(false); btn.focus(); } });
+  menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { setOpen(false); }); });
+})();
