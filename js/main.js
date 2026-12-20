@@ -210,10 +210,13 @@ document.addEventListener("DOMContentLoaded", function () {
     var go = function (n) {
       quotes[q].classList.remove("is-active"); if (dots[q]) dots[q].classList.remove("is-active");
       q = (n + quotes.length) % quotes.length;
-      quotes[q].classList.add("is-active"); if (dots[q]) dots[q].classList.add("is-active");
+      quotes[q].classList.add("is-active"); if (dots[q]) dots[q].classList.add("is-active"); dots.forEach(function (d, i) { if (i === q) d.setAttribute("aria-current", "true"); else d.removeAttribute("aria-current"); });
     };
     var qrestart = function () { clearInterval(qt); qt = setInterval(function () { if (!document.hidden) go(q + 1); }, 8000); };
     dots.forEach(function (d, n) { d.addEventListener("click", function () { go(n); qrestart(); }); });
+    var qp = document.querySelector(".v2-qprev"), qn = document.querySelector(".v2-qnext");
+    if (qp) qp.addEventListener("click", function () { go(q - 1); qrestart(); });
+    if (qn) qn.addEventListener("click", function () { go(q + 1); qrestart(); });
     var box = document.querySelector(".v2-quotes");
     var sx = null, sy = null;
     if (box) {

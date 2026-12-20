@@ -554,3 +554,18 @@ button.wa-float:focus-visible { outline: 3px solid var(--v2-accent, #D9A441); ou
 .visa-strip .eyebrow { margin: 0; }
 .visa-strip p { flex: 1 1 320px; margin: 0; }
 @media (max-width: 640px) { .visa-strip .btn { width: 100%; text-align: center; } }
+
+/* About: company facts */
+.company-facts { list-style: none; padding: 18px 20px; margin: 18px 0; border: 1px solid rgba(0,0,0,.12); }
+.company-facts li { padding: 6px 0; border-bottom: 1px solid rgba(0,0,0,.06); }
+.company-facts li:last-child { border-bottom: 0; }
+
+/* Testimonials: clear arrows + round dots (Dec 2026) */
+.v2-qnav { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 36px; }
+.v2-qnav .v2-dots { margin-top: 0; gap: 4px; }
+.v2-qnav .v2-dots button { width: 26px; height: 26px; padding: 8px; border-radius: 50%; background: rgba(40,30,20,.25); background-clip: content-box; transition: background .25s, padding .25s; }
+.v2-qnav .v2-dots button.is-active { background-color: var(--v2-accent); padding: 6px; }
+.v2-qarrow { width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--v2-ink); background: transparent; color: var(--v2-ink); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: background .25s, color .25s, border-color .25s; }
+.v2-qarrow:hover, .v2-qarrow:focus-visible { background: var(--v2-accent); border-color: var(--v2-accent); color: #fff; }
+.v2-qarrow::after { content: none !important; }
+@media (max-width: 760px) { .v2-qnav .v2-dots button { width: 26px; } .v2-qarrow { width: 44px; height: 44px; } }
