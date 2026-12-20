@@ -486,3 +486,28 @@ body:not(.home) main > section.section-tight + section:not([style]):not([class*=
 .flight-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .flight-option { min-width: 0; padding: 16px 14px; }
 @media (max-width: 640px) { .flight-options { grid-template-columns: repeat(2, 1fr); } .flight-fare { font-size: 1.1rem; } }
+
+/* WhatsApp: two chats with language flags (Dec 2026) */
+.wa-flags { display: inline-flex; gap: 4px; flex: none; }
+.wa-flag { display: block; width: 20px; height: 14px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
+.v2-footer-contact > a.wa-line { display: inline-flex; align-items: flex-start; gap: 12px; align-self: flex-start; }
+.v2-footer-contact > a.wa-line .wa-flags { margin-top: 6px; }
+.v2-footer-contact a.wa-line .wa-line-txt { color: inherit; font-size: inherit; display: flex; flex-direction: column; }
+.v2-footer-contact a.wa-line small { font-family: var(--v2-sans); font-size: .8rem; letter-spacing: .02em; color: var(--v2-muted); margin-top: 2px; }
+.v2-footer-contact a.wa-line small span { color: inherit; font-size: inherit; }
+.contact-pill.wa .wa-flags { margin-left: -2px; }
+.contact-pill.wa .wa-flag { box-shadow: 0 0 0 1px rgba(255,255,255,.6); }
+button.wa-float { border: 0; padding: 0; cursor: pointer; font: inherit; }
+button.wa-float:focus-visible { outline: 3px solid var(--v2-accent, #D9A441); outline-offset: 3px; }
+.wa-menu { position: fixed; right: 20px; bottom: 88px; z-index: 91; width: min(310px, calc(100vw - 28px)); background: #fff; border-radius: 14px; padding: 16px; box-shadow: 0 24px 60px -18px rgba(10,53,53,.45), 0 0 0 1px rgba(15,76,76,.08); display: flex; flex-direction: column; gap: 8px; transform-origin: bottom right; animation: wa-menu-in .22s ease-out; }
+.wa-menu[hidden] { display: none; }
+@keyframes wa-menu-in { from { opacity: 0; transform: translateY(8px) scale(.97); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .wa-menu { animation: none; } }
+.wa-menu-title { margin: 0 0 4px; font-family: var(--v2-serif, Fraunces, serif); font-size: 1.08rem; color: #0F4C4C; line-height: 1.25; display: flex; flex-direction: column; }
+.wa-menu-title small { font-family: var(--v2-sans, Inter, sans-serif); font-size: .8rem; color: #6b6358; margin-top: 2px; }
+.wa-option { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 10px; background: #F6EFE3; color: #241f18; text-decoration: none; border: 1px solid transparent; transition: border-color .2s, background .2s; }
+.wa-option:hover, .wa-option:focus-visible { background: #eef8f1; border-color: #25d366; color: #241f18; }
+.wa-option strong { display: block; font-family: var(--v2-sans, Inter, sans-serif); font-weight: 600; font-size: .98rem; }
+.wa-option small { display: block; font-size: .8rem; color: #6b6358; margin-top: 2px; }
+.wa-option .wa-flag { width: 22px; height: 15px; }
+@media (max-width: 520px) { .wa-menu { right: 14px; bottom: 80px; } }
