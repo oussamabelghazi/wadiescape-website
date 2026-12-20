@@ -520,3 +520,26 @@ button.wa-float:focus-visible { outline: 3px solid var(--v2-accent, #D9A441); ou
 .v2-btn:hover::after, .btn:hover::after, .v2-btn:focus-visible::after, .btn:focus-visible::after { width: 18px !important; transform: translateX(6px) !important; }
 .main-nav .btn::after, .main-nav .btn.btn-primary::after, .main-nav .btn:hover::after { width: 12px !important; }
 .main-nav .btn:hover::after { transform: translateX(4px) !important; }
+
+/* Circuit pages: link to the next package up */
+.pkg-next { margin: 40px 0 8px; padding: 28px 26px; border: 1px solid rgba(0,0,0,.12); background: var(--cream-dark, #f3ede3); }
+.pkg-next-tag { display: block; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; opacity: .75; margin-bottom: 6px; }
+.pkg-next h2 { margin: 0 0 14px; }
+.pkg-next h3 { margin: 0 0 8px; }
+.pkg-next p { margin: 0 0 18px; }
+@media (max-width: 640px) { .pkg-next { padding: 22px 18px; } .pkg-next .btn { display: block; text-align: center; } }
+
+/* Visa guide: at-a-glance table */
+.visa-short { font-size: 1.08rem; padding: 18px 20px; border-left: 3px solid var(--terracotta, #c0623a); background: var(--cream-dark, #f3ede3); }
+.visa-table-wrap { overflow-x: auto; margin: 0 0 12px; }
+.visa-table { width: 100%; border-collapse: collapse; font-size: .97rem; }
+.visa-table th, .visa-table td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid rgba(0,0,0,.12); }
+.visa-table th { font-weight: 600; background: var(--cream-dark, #f3ede3); }
+.visa-table td:first-child { font-weight: 600; white-space: nowrap; }
+@media (max-width: 640px) { .visa-table td:first-child { white-space: normal; } .visa-table th, .visa-table td { padding: 10px 8px; font-size: .9rem; } }
+
+/* Packages: visa reminder under the flights block */
+.visa-strip { max-width: 860px; margin: 18px 0 0; padding: 18px 20px; border: 1px solid rgba(0,0,0,.12); display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.visa-strip .eyebrow { margin: 0; }
+.visa-strip p { flex: 1 1 320px; margin: 0; }
+@media (max-width: 640px) { .visa-strip .btn { width: 100%; text-align: center; } }
