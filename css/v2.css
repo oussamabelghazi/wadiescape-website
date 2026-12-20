@@ -496,7 +496,13 @@ body:not(.home) main > section.section-tight + section:not([style]):not([class*=
 .v2-footer-contact a.wa-line small { font-family: var(--v2-sans); font-size: .8rem; letter-spacing: .02em; color: var(--v2-muted); margin-top: 2px; }
 .v2-footer-contact a.wa-line small span { color: inherit; font-size: inherit; }
 .contact-pill.wa .wa-flags { margin-left: -2px; }
-.contact-pill.wa .wa-flag { box-shadow: 0 0 0 1px rgba(255,255,255,.6); }
+.contact-pill.wa .wa-flag { box-shadow: 0 0 0 1px rgba(0,0,0,.18); }
+.contact-direct a.contact-pill .wa-flag, .contact-direct a.contact-pill svg { flex: none; }
+@media (max-width: 600px) {
+  .contact-direct a.contact-pill { align-self: stretch; width: 100%; box-sizing: border-box; padding: 12px 14px; gap: 10px; font-size: .92rem; white-space: normal; min-width: 0; line-height: 1.35; }
+  .contact-direct a.contact-pill.mail { white-space: normal; overflow-wrap: anywhere; }
+  .form-card { padding-left: 20px; padding-right: 20px; }
+}
 button.wa-float { border: 0; padding: 0; cursor: pointer; font: inherit; }
 button.wa-float:focus-visible { outline: 3px solid var(--v2-accent, #D9A441); outline-offset: 3px; }
 .wa-menu { position: fixed; right: 20px; bottom: 88px; z-index: 91; width: min(310px, calc(100vw - 28px)); background: #fff; border-radius: 14px; padding: 16px; box-shadow: 0 24px 60px -18px rgba(10,53,53,.45), 0 0 0 1px rgba(15,76,76,.08); display: flex; flex-direction: column; gap: 8px; transform-origin: bottom right; animation: wa-menu-in .22s ease-out; }
@@ -520,6 +526,11 @@ button.wa-float:focus-visible { outline: 3px solid var(--v2-accent, #D9A441); ou
 .v2-btn:hover::after, .btn:hover::after, .v2-btn:focus-visible::after, .btn:focus-visible::after { width: 18px !important; transform: translateX(6px) !important; }
 .main-nav .btn::after, .main-nav .btn.btn-primary::after, .main-nav .btn:hover::after { width: 12px !important; }
 .main-nav .btn:hover::after { transform: translateX(4px) !important; }
+/* WhatsApp logo instead of the word (footer, contact) */
+.v2-footer-contact > a.wa-line { align-items: center; gap: 10px; }
+.v2-footer-contact > a.wa-line .wa-flags { margin-top: 0; align-self: flex-start; margin-top: 7px; }
+.v2-footer-contact > a.wa-line .wa-ico { flex: none; color: #1fa855; align-self: flex-start; margin-top: 3px; }
+.contact-pill.wa > svg:first-child { color: #1fa855; }
 
 /* Circuit pages: link to the next package up */
 .pkg-next { margin: 40px 0 8px; padding: 28px 26px; border: 1px solid rgba(0,0,0,.12); background: var(--cream-dark, #f3ede3); }
