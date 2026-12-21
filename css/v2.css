@@ -569,3 +569,22 @@ button.wa-float:focus-visible { outline: 3px solid var(--v2-accent, #D9A441); ou
 .v2-qarrow:hover, .v2-qarrow:focus-visible { background: var(--v2-accent); border-color: var(--v2-accent); color: #fff; }
 .v2-qarrow::after { content: none !important; }
 @media (max-width: 760px) { .v2-qnav .v2-dots button { width: 26px; } .v2-qarrow { width: 44px; height: 44px; } }
+
+/* Testimonials nav: neutralise native button styles (iOS Safari) */
+.v2-qnav button { -webkit-appearance: none; appearance: none; margin: 0; font: inherit; line-height: 0; box-shadow: none; }
+.v2-qarrow { padding: 0; flex: 0 0 auto; }
+.v2-qarrow svg { display: block; }
+.v2-qnav .v2-dots { display: flex; align-items: center; flex: 0 0 auto; }
+
+/* Visa table: stacked cards on phones */
+@media (max-width: 640px) {
+  .visa-table, .visa-table tbody, .visa-table tr, .visa-table td { display: block; width: 100%; }
+  .visa-table thead { display: none; }
+  .visa-table tr { border: 1px solid rgba(0,0,0,.14); margin: 0 0 14px; background: #fff; }
+  .visa-table td { border-bottom: 1px solid rgba(0,0,0,.08); padding: 10px 14px; font-size: .95rem; }
+  .visa-table td:last-child { border-bottom: 0; }
+  .visa-table td:first-child { background: var(--cream-dark, #f3ede3); font-size: 1rem; white-space: normal; }
+  .visa-table td:not(:first-child)::before { content: attr(data-label); display: block; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; opacity: .65; margin-bottom: 3px; font-weight: 600; }
+}
+/* Visa table on larger screens: fixed columns, aligned top */
+@media (min-width: 641px) { .visa-table { table-layout: fixed; } .visa-table th:first-child, .visa-table td:first-child { width: 28%; } }
