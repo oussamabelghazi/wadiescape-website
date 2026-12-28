@@ -200,6 +200,13 @@ document.addEventListener("DOMContentLoaded", function () {
       panels.forEach(function (o) { o.classList.toggle("is-open", o === pn); });
     };
     pn.addEventListener("mouseenter", open);
+    // Touch tablets: first tap opens the panel, second tap follows the link
+    var wasOpen = true;
+    pn.addEventListener("touchstart", function () { wasOpen = pn.classList.contains("is-open"); }, { passive: true });
+    pn.addEventListener("click", function (e) {
+      if (wide.matches && !wasOpen) { e.preventDefault(); open(); }
+      wasOpen = true;
+    });
     pn.addEventListener("focus", open);
   });
   // Testimonials: autoplay, dots and swipe
