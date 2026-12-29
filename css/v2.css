@@ -635,3 +635,12 @@ button.wa-float:focus-visible { outline: 3px solid var(--v2-accent, #D9A441); ou
 /* Hero: counter and arrows clear of the WhatsApp button */
 @media (min-width: 761px) { .v2-hero-count { right: 104px; } }
 @media (max-height: 500px) { .v2-arrow { display: none; } }
+
+/* Home: commitments */
+.v2-promises { list-style: none; padding: 0; margin: 60px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px; text-align: left; }
+.v2-promises li { border-top: 1px solid var(--v2-line); padding-top: 22px; }
+.v2-promises span { font-family: var(--v2-serif); color: var(--v2-accent); }
+.v2-promises h3 { font-family: var(--v2-serif); font-weight: 400; font-size: 1.35rem; line-height: 1.25; margin: 10px 0 10px; }
+.v2-promises p { margin: 0; font-size: .98rem; line-height: 1.7; }
+@media (max-width: 1000px) { .v2-promises { grid-template-columns: 1fr 1fr; gap: 36px 32px; } }
+@media (max-width: 560px) { .v2-promises { grid-template-columns: 1fr; gap: 28px; margin-top: 44px; } }
