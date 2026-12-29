@@ -25,8 +25,10 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/style.css?v=20261229">
-<link rel="stylesheet" href="/css/v2.css?v=20261229">
+<link rel="preload" as="image" href="/assets/images/oman/oman-jebel-shams-canyon-m.webp" media="(max-width: 440px) and (orientation: portrait)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/images/oman/oman-jebel-shams-canyon.webp" media="not all and (max-width: 440px) and (orientation: portrait)" fetchpriority="high">
+<link rel="stylesheet" href="../css/style.css?v=20261229b">
+<link rel="stylesheet" href="/css/v2.css?v=20261229b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,7 +122,7 @@
 
 <main>
 
-  <section class="page-hero has-photo" style="--hero-bg:url('/assets/images/oman/oman-jebel-shams-canyon.webp')">
+  <section class="page-hero has-photo" style="--hero-bg:url('/assets/images/oman/oman-jebel-shams-canyon.webp');--hero-bg-m:url('/assets/images/oman/oman-jebel-shams-canyon-m.webp')">
     <div class="container">
       <span class="eyebrow">Circuits</span>
       <h1>Circuits à Oman, de&nbsp;4&nbsp;à&nbsp;11&nbsp;jours</h1>
@@ -133,7 +135,7 @@
       <div class="card-grid card-grid-auto pkg-align">
 
         <div class="pkg-card" id="muscat-escape">
-          <img src="../assets/images/package-muscat-escape.webp" alt="Grande Mosquée du Sultan Qaboos à Mascate">
+          <img src="../assets/images/package-muscat-escape.webp" srcset="../assets/images/package-muscat-escape-md.webp 1280w, ../assets/images/package-muscat-escape.webp 1920w" sizes="(max-width: 800px) 100vw, 600px" alt="Grande Mosquée du Sultan Qaboos à Mascate">
           <div class="pkg-card-body">
             <h3>Escapade à Mascate</h3>
             <p style="font-weight:600;color:var(--terracotta);">4 jours / 3 nuits</p>
@@ -152,7 +154,7 @@
         </div>
 
         <div class="pkg-card pkg-silver" id="coast-explorer">
-          <img src="../assets/images/package-coast-explorer.webp" alt="Boutre traditionnel naviguant le long de la côte montagneuse d'Oman">
+          <img src="../assets/images/package-coast-explorer.webp" srcset="../assets/images/package-coast-explorer-md.webp 1280w, ../assets/images/package-coast-explorer.webp 1920w" sizes="(max-width: 800px) 100vw, 600px" alt="Boutre traditionnel naviguant le long de la côte montagneuse d'Oman" loading="lazy">
           <div class="pkg-card-body">
             <h3>Côte d'Oman</h3>
             <p style="font-weight:600;color:var(--terracotta);">6 jours / 5 nuits</p>
@@ -171,7 +173,7 @@
         </div>
 
         <div class="pkg-card pkg-gold" id="desert-mountains">
-          <img src="../assets/images/package-desert-mountains.webp" alt="Spectaculaire canyon de montagne à l'intérieur d'Oman">
+          <img src="../assets/images/package-desert-mountains.webp" srcset="../assets/images/package-desert-mountains-md.webp 1280w, ../assets/images/package-desert-mountains.webp 1920w" sizes="(max-width: 800px) 100vw, 600px" alt="Spectaculaire canyon de montagne à l'intérieur d'Oman" loading="lazy">
           <div class="pkg-card-body">
             <h3>Désert et montagnes</h3>
             <p style="font-weight:600;color:var(--terracotta);">8 jours / 7 nuits</p>
@@ -191,7 +193,7 @@
         </div>
 
         <div class="pkg-card" id="ultimate-oman">
-          <img src="../assets/images/package-ultimate-oman.webp" alt="Camping sous un ciel étoilé dans le désert d'Oman">
+          <img src="../assets/images/package-ultimate-oman.webp" srcset="../assets/images/package-ultimate-oman-md.webp 1280w, ../assets/images/package-ultimate-oman.webp 1920w" sizes="(max-width: 800px) 100vw, 600px" alt="Camping sous un ciel étoilé dans le désert d'Oman" loading="lazy">
           <div class="pkg-card-body">
             <h3>Oman complet</h3>
             <p style="font-weight:600;color:var(--terracotta);">11 jours / 10 nuits</p>
@@ -345,7 +347,7 @@
     </div>
   </section>
 
-  <section class="band-teal cta-final has-photo" style="--cta-bg:url('/assets/images/oman/oman-desert-camp.webp')">
+  <section class="band-teal cta-final has-photo" style="--cta-bg:url('/assets/images/oman/oman-desert-camp.webp');--cta-bg-m:url('/assets/images/oman/oman-desert-camp-m.webp')">
     <div class="container">
       <h2>Vous hésitez entre plusieurs formules ?</h2>
       <p>Parlez-nous un peu de votre voyage et nous vous recommanderons le bon point de départ.</p>
@@ -391,6 +393,6 @@
 
 <div class="wa-widget"><div class="wa-menu" id="wa-menu" hidden><p class="wa-menu-title">Écrivez-nous sur WhatsApp<small>Choisissez votre langue</small></p><a class="wa-option" href="https://wa.me/33745255947?text=Bonjour%20Wadi%20Escape%2C%20je%20souhaite%20pr%C3%A9parer%20un%20voyage%20%C3%A0%20Oman." target="_blank" rel="noopener"><span class="wa-flags"><svg class="wa-flag" viewBox="0 0 3 2" width="20" height="14" aria-hidden="true" focusable="false"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg><svg class="wa-flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7"/></svg></span><span><strong>Français · English</strong><small>+33 7 45 25 59 47</small></span></a><a class="wa-option" href="https://wa.me/96898866945?text=Hello%20Wadi%20Escape%2C%20I%27d%20like%20to%20plan%20a%20trip%20to%20Oman." target="_blank" rel="noopener"><span class="wa-flags"><svg class="wa-flag" viewBox="0 0 6 3" width="20" height="14" aria-hidden="true" focusable="false"><rect width="6" height="3" fill="#DB161B"/><rect x="1.5" width="4.5" height="1" fill="#fff"/><rect x="1.5" y="2" width="4.5" height="1" fill="#008000"/></svg><svg class="wa-flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7"/></svg></span><span><strong>English · <span lang="ar">العربية</span></strong><small>+968 9886 6945</small></span></a></div><button class="wa-float" type="button" aria-expanded="false" aria-controls="wa-menu" aria-label="Nous écrire sur WhatsApp" title="Nous écrire sur WhatsApp" data-close="Fermer"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-4.9A9 9 0 1 1 8.1 19.4L3 21z"/><path d="M9.2 8.2c.2 2.5 3.6 5.8 6.3 6.1l1.1-1.3-2.1-1-.9.7c-.9-.4-2-1.5-2.4-2.4l.7-.9-1-2.1-1.7.9z" fill="currentColor" stroke="none"/></svg></button></div>
 
-<script src="../js/main.js?v=20261229"></script>
+<script src="../js/main.js?v=20261229b"></script>
 </body>
 </html>

@@ -644,3 +644,10 @@ button.wa-float:focus-visible { outline: 3px solid var(--v2-accent, #D9A441); ou
 .v2-promises p { margin: 0; font-size: .98rem; line-height: 1.7; }
 @media (max-width: 1000px) { .v2-promises { grid-template-columns: 1fr 1fr; gap: 36px 32px; } }
 @media (max-width: 560px) { .v2-promises { grid-template-columns: 1fr; gap: 28px; margin-top: 44px; } }
+
+/* Phones: lighter banner photos, same centre framing */
+.v2-hero-slides picture, .v2-panel picture { display: contents; }
+@media (max-width: 440px) and (orientation: portrait) {
+  .page-hero.has-photo { background-image: linear-gradient(180deg, rgba(20,16,12,.35) 0%, rgba(20,16,12,.3) 50%, rgba(20,16,12,.62) 100%), var(--hero-bg-m, var(--hero-bg)); }
+  .cta-final.has-photo { background-image: var(--cta-bg-m, var(--cta-bg, none)); }
+}

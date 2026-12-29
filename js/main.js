@@ -151,7 +151,14 @@ document.addEventListener("DOMContentLoaded", function () {
     hero.appendChild(dotsWrap);
     var i = 0, timer;
     var pad = function (n) { return (n < 10 ? "0" : "") + n; };
-    var prime = function (im) { if (im && im.loading === "lazy") im.loading = "eager"; };
+    // Slides 2+ wait for the first photo: their real sources sit in data-* attributes
+    var prime = function (im) {
+      if (!im || !im.hasAttribute("data-src")) return;
+      var so = im.parentNode.querySelector("source[data-srcset]");
+      if (so) { so.srcset = so.getAttribute("data-srcset"); so.removeAttribute("data-srcset"); }
+      if (im.hasAttribute("data-srcset")) { im.srcset = im.getAttribute("data-srcset"); im.removeAttribute("data-srcset"); }
+      im.src = im.getAttribute("data-src"); im.removeAttribute("data-src");
+    };
     var show = function (n) {
       slides[i].classList.remove("is-active");
       if (dotsWrap.children[i]) dotsWrap.children[i].classList.remove("is-active");
@@ -187,8 +194,9 @@ document.addEventListener("DOMContentLoaded", function () {
       if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { show(dx < 0 ? i + 1 : i - 1); restart(); }
       x0 = null;
     }, { passive: true });
-    prime(slides[1]);
-    window.addEventListener("load", function () { slides.forEach(prime); });
+    var primeAll = function () { slides.forEach(prime); };
+    if (document.readyState === "complete") primeAll(); else window.addEventListener("load", primeAll);
+    setTimeout(primeAll, 4000);
     restart();
   }
   // Destination panels: open on hover / focus (desktop)

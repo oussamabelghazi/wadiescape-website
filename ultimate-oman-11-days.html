@@ -25,8 +25,10 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=20261229">
-<link rel="stylesheet" href="/css/v2.css?v=20261229">
+<link rel="preload" as="image" href="/assets/images/oman/oman-wahiba-dunes-walker-m.webp" media="(max-width: 440px) and (orientation: portrait)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/images/oman/oman-wahiba-dunes-walker.webp" media="not all and (max-width: 440px) and (orientation: portrait)" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css?v=20261229b">
+<link rel="stylesheet" href="/css/v2.css?v=20261229b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -113,7 +115,7 @@
 
 <main>
 
-  <section class="page-hero has-photo" style="--hero-bg:url('/assets/images/oman/oman-wahiba-dunes-walker.webp')">
+  <section class="page-hero has-photo" style="--hero-bg:url('/assets/images/oman/oman-wahiba-dunes-walker.webp');--hero-bg-m:url('/assets/images/oman/oman-wahiba-dunes-walker-m.webp')">
     <div class="container">
       <span class="eyebrow">Sample itinerary</span>
       <h1>Ultimate Oman Experience: 11 days, coast to desert to mountains</h1>
@@ -123,7 +125,7 @@
 
   <section class="section-tight">
     <div class="container" style="max-width:760px;">
-      <img class="ph-wide" src="assets/images/package-ultimate-oman.webp" alt="Camping under a star-filled desert sky in Oman" loading="lazy">
+      <img class="ph-wide" src="assets/images/package-ultimate-oman.webp" srcset="assets/images/package-ultimate-oman-md.webp 1280w, assets/images/package-ultimate-oman.webp 1920w" sizes="(max-width: 800px) 100vw, 600px" alt="Camping under a star-filled desert sky in Oman" loading="lazy">
       <div style="height:24px;"></div>
 
       <p><strong>11 days / 10 nights · From €4,450 per person, twin-share, land only · Stay: W Muscat, IntercityHotel Nizwa, a mountain resort of your choice on Jebel Akhdar, a desert camp or resort in the Wahiba Sands, a resort or camp by the Sugar Dunes and Sifawy Boutique Hotel</strong></p>
@@ -134,77 +136,77 @@
 
       <p>Your driver meets you at the airport and takes you to the W Muscat, on the seafront of Shatti Al Qurum. Pool, sunset over the Gulf of Oman and a quiet first evening.</p>
 
-      <img class="ph-wide" src="assets/images/oman/hotel-w-muscat-pool-sm.webp" srcset="assets/images/oman/hotel-w-muscat-pool-sm.webp 1600w, assets/images/oman/hotel-w-muscat-pool.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="The W Muscat and its pools on the Shatti Al Qurum seafront" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/hotel-w-muscat-pool-sm.webp" srcset="assets/images/oman/hotel-w-muscat-pool-md.webp 1280w, assets/images/oman/hotel-w-muscat-pool-sm.webp 1600w, assets/images/oman/hotel-w-muscat-pool.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="The W Muscat and its pools on the Shatti Al Qurum seafront" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 2: Muscat culture</h2>
 
       <p>The Sultan Qaboos Grand Mosque in the morning (closed to visitors on Fridays), its marble courtyards and giant Persian carpet. Then the Mutrah Corniche and its souq of frankincense, silver and spices, the Muttrah cable car for the view over the bay, Old Muscat between Al Alam Palace and the Jalali and Mirani forts, and the Bait Al Zubair Museum: the start of our full cultural programme. See our <a href="muscat-things-to-do">Muscat guide</a>.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-mutrah-corniche-aerial-sm.webp" srcset="assets/images/oman/oman-mutrah-corniche-aerial-sm.webp 1600w, assets/images/oman/oman-mutrah-corniche-aerial.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="The Mutrah Corniche curving along the bay of Muscat, with the Hajar mountains behind" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-mutrah-corniche-aerial-sm.webp" srcset="assets/images/oman/oman-mutrah-corniche-aerial-md.webp 1280w, assets/images/oman/oman-mutrah-corniche-aerial-sm.webp 1600w, assets/images/oman/oman-mutrah-corniche-aerial.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="The Mutrah Corniche curving along the bay of Muscat, with the Hajar mountains behind" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 3: dolphin cruise</h2>
 
       <p>A morning cruise along the cliffs looking for dolphins, with a snorkel stop in a calm cove. In the afternoon, rest by the pool, or head out to Wakan, a mountain village of stone houses, terraces and apricot orchards reached by a short climb (optional).</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-balad-sayt-village-4k-sm.webp" srcset="assets/images/oman/oman-balad-sayt-village-4k-sm.webp 1600w, assets/images/oman/oman-balad-sayt-village-4k.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Terraced mountain village and palm groves in the Hajar mountains of Oman" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-balad-sayt-village-4k-sm.webp" srcset="assets/images/oman/oman-balad-sayt-village-4k-md.webp 1280w, assets/images/oman/oman-balad-sayt-village-4k-sm.webp 1600w, assets/images/oman/oman-balad-sayt-village-4k.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Terraced mountain village and palm groves in the Hajar mountains of Oman" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 4: Nizwa heritage</h2>
 
       <p>Inland to <a href="nizwa-guide">Nizwa</a>: the great round tower of the fort, the famous Nizwa souq of pottery, silver and dates (livestock market on Friday mornings), with kahwa and dates the Omani way, then Jabreen Castle and its painted ceilings and Bahla Fort, a UNESCO World Heritage Site. Taste halwa straight from the pot. Overnight at the IntercityHotel Nizwa.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-nizwa-fort-guards-sm.webp" srcset="assets/images/oman/oman-nizwa-fort-guards-sm.webp 900w, assets/images/oman/oman-nizwa-fort-guards.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Traditional welcome in the courtyard of Nizwa Fort" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-nizwa-fort-guards-sm.webp" srcset="assets/images/oman/oman-nizwa-fort-guards-sm.webp 900w, assets/images/oman/oman-nizwa-fort-guards-md.webp 1280w, assets/images/oman/oman-nizwa-fort-guards.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Traditional welcome in the courtyard of Nizwa Fort" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 5: Jebel Akhdar</h2>
 
       <p>Up to Oman's Green Mountain by 4x4, at around 2,000 metres: terraced villages above the canyon, falaj irrigation channels, pomegranate trees and, in spring, the rose terraces. Night in a mountain resort chosen with you, such as the Hotel Indigo Jabal Akhdar Resort &amp; Spa. The road above the checkpoint is 4x4 only, see our <a href="jabal-akhdar-guide">Jebel Akhdar guide</a>. On request, we can swap for <a href="jebel-shams-guide">Jebel Shams</a>, Oman's highest mountain, and its Grand Canyon views from the Balcony Walk.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-jebel-shams-cliff-sm.webp" srcset="assets/images/oman/oman-jebel-shams-cliff-sm.webp 1600w, assets/images/oman/oman-jebel-shams-cliff.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="A traveller on the edge of the Jebel Shams canyon, Oman's Grand Canyon" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-jebel-shams-cliff-sm.webp" srcset="assets/images/oman/oman-jebel-shams-cliff-md.webp 1280w, assets/images/oman/oman-jebel-shams-cliff-sm.webp 1600w, assets/images/oman/oman-jebel-shams-cliff.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="A traveller on the edge of the Jebel Shams canyon, Oman's Grand Canyon" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 6: into the Wahiba Sands</h2>
 
       <p>Down from the mountains and into the dunes of the Wahiba Sands by 4x4. Camels, sunset from the top of a dune, Bedouin music, a barbecue dinner and a night under a sky full of stars, in a camp or a desert resort.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-desert-camp-sm.webp" srcset="assets/images/oman/oman-desert-camp-sm.webp 900w, assets/images/oman/oman-desert-camp.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="A desert camp majlis facing the dunes of the Wahiba Sands" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-desert-camp-sm.webp" srcset="assets/images/oman/oman-desert-camp-sm.webp 900w, assets/images/oman/oman-desert-camp-md.webp 1280w, assets/images/oman/oman-desert-camp.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="A desert camp majlis facing the dunes of the Wahiba Sands" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 7: Barr Al Hikman and the Sugar Dunes</h2>
 
       <p>A remote road to the coast of Al Wusta. Barr Al Hikman, a peninsula facing Masirah Island, is one of the great bird sites of Arabia, with flamingos and waders on its salt flats in winter. Nearby, the white Sugar Dunes roll down to the sea: an unreal landscape, especially at sunset. Overnight at the Sugardunes Resort, on the beach facing the dunes, or at the Dream Camp in Barr Al Hikman.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-flamingos-lagoon-sm.webp" srcset="assets/images/oman/oman-flamingos-lagoon-sm.webp 1600w, assets/images/oman/oman-flamingos-lagoon.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Flamingos in a coastal lagoon of Oman" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-flamingos-lagoon-sm.webp" srcset="assets/images/oman/oman-flamingos-lagoon-md.webp 1280w, assets/images/oman/oman-flamingos-lagoon-sm.webp 1600w, assets/images/oman/oman-flamingos-lagoon.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Flamingos in a coastal lagoon of Oman" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 8: Sur and the coast</h2>
 
       <p>Along the coast to Sur, the city of sailors, and its traditional shipyard where dhows are still built in wood, then the view from the Ayjah lighthouse. On request, head out at dawn with local fishermen. Evening at the Sifawy Boutique Hotel in Jebel Sifah, a marina resort facing the sea.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-sur-dhow-bridge-sm.webp" srcset="assets/images/oman/oman-sur-dhow-bridge-sm.webp 1600w, assets/images/oman/oman-sur-dhow-bridge.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="A traditional dhow moored in the lagoon of Sur, below the bridge of Sur" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-sur-dhow-bridge-sm.webp" srcset="assets/images/oman/oman-sur-dhow-bridge-md.webp 1280w, assets/images/oman/oman-sur-dhow-bridge-sm.webp 1600w, assets/images/oman/oman-sur-dhow-bridge.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="A traditional dhow moored in the lagoon of Sur, below the bridge of Sur" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 9: Wadi Shab and the coast</h2>
 
       <p>A day for <a href="wadi-shab-guide">Wadi Shab</a>: boat crossing, a walk between palm trees and canyon walls, then a swim through green pools to a hidden cave and its waterfall. On the way back, the turquoise Bimmah Sinkhole. Second night at Sifawy.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-wadi-canyon-pools-sm.webp" srcset="assets/images/oman/oman-wadi-canyon-pools-sm.webp 1600w, assets/images/oman/oman-wadi-canyon-pools.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Turquoise pools at the bottom of a narrow canyon in the Hajar mountains" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-wadi-canyon-pools-sm.webp" srcset="assets/images/oman/oman-wadi-canyon-pools-md.webp 1280w, assets/images/oman/oman-wadi-canyon-pools-sm.webp 1600w, assets/images/oman/oman-wadi-canyon-pools.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Turquoise pools at the bottom of a narrow canyon in the Hajar mountains" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 10: back to Muscat</h2>
 
       <p>A slow morning on the beach at Jebel Sifah, then back to Muscat for the Amouage perfume factory (Sunday to Thursday), a last stroll in the souq and a farewell dinner by the sea.</p>
 
-      <img class="ph-wide" src="assets/images/oman/hotel-sifawy-marina-sm.webp" srcset="assets/images/oman/hotel-sifawy-marina-sm.webp 1600w, assets/images/oman/hotel-sifawy-marina.webp 1920w" sizes="(max-width: 800px) 100vw, 760px" alt="The marina of Jebel Sifah, next to the Sifawy Boutique Hotel" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/hotel-sifawy-marina-sm.webp" srcset="assets/images/oman/hotel-sifawy-marina-md.webp 1280w, assets/images/oman/hotel-sifawy-marina-sm.webp 1600w, assets/images/oman/hotel-sifawy-marina.webp 1920w" sizes="(max-width: 800px) 100vw, 760px" alt="The marina of Jebel Sifah, next to the Sifawy Boutique Hotel" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 11: departure</h2>
 
       <p>Airport transfer for your flight home.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-muscat-coast-sm.webp" srcset="assets/images/oman/oman-muscat-coast-sm.webp 900w, assets/images/oman/oman-muscat-coast.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Mosque and mountains along the coast of Muscat" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-muscat-coast-sm.webp" srcset="assets/images/oman/oman-muscat-coast-sm.webp 900w, assets/images/oman/oman-muscat-coast-md.webp 1280w, assets/images/oman/oman-muscat-coast.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Mosque and mountains along the coast of Muscat" loading="lazy">
       <div style="height:20px;"></div>
 
       <p><em>This is an indicative day-by-day plan. We adjust the order, the pace and the hotels to your flights, your season and your interests, and confirm availability in your quote.</em></p>
@@ -243,7 +245,7 @@
     </div>
   </section>
 
-  <section class="band-teal cta-final has-photo" style="--cta-bg:url('/assets/images/oman/oman-desert-camp.webp')">
+  <section class="band-teal cta-final has-photo" style="--cta-bg:url('/assets/images/oman/oman-desert-camp.webp');--cta-bg-m:url('/assets/images/oman/oman-desert-camp-m.webp')">
     <div class="container">
       <h2>Ready for the full Oman journey?</h2>
       <p>Tell us your dates and we will build the complete route around you.</p>
@@ -289,6 +291,6 @@
 
 <div class="wa-widget"><div class="wa-menu" id="wa-menu" hidden><p class="wa-menu-title">Chat with us on WhatsApp<small>Choose your language</small></p><a class="wa-option" href="https://wa.me/33745255947?text=Hello%20Wadi%20Escape%2C%20I%27d%20like%20to%20plan%20a%20trip%20to%20Oman." target="_blank" rel="noopener"><span class="wa-flags"><svg class="wa-flag" viewBox="0 0 3 2" width="20" height="14" aria-hidden="true" focusable="false"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg><svg class="wa-flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7"/></svg></span><span><strong>Français · English</strong><small>+33 7 45 25 59 47</small></span></a><a class="wa-option" href="https://wa.me/96898866945?text=Hello%20Wadi%20Escape%2C%20I%27d%20like%20to%20plan%20a%20trip%20to%20Oman." target="_blank" rel="noopener"><span class="wa-flags"><svg class="wa-flag" viewBox="0 0 6 3" width="20" height="14" aria-hidden="true" focusable="false"><rect width="6" height="3" fill="#DB161B"/><rect x="1.5" width="4.5" height="1" fill="#fff"/><rect x="1.5" y="2" width="4.5" height="1" fill="#008000"/></svg><svg class="wa-flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7"/></svg></span><span><strong>English · <span lang="ar">العربية</span></strong><small>+968 9886 6945</small></span></a></div><button class="wa-float" type="button" aria-expanded="false" aria-controls="wa-menu" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp" data-close="Close"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-4.9A9 9 0 1 1 8.1 19.4L3 21z"/><path d="M9.2 8.2c.2 2.5 3.6 5.8 6.3 6.1l1.1-1.3-2.1-1-.9.7c-.9-.4-2-1.5-2.4-2.4l.7-.9-1-2.1-1.7.9z" fill="currentColor" stroke="none"/></svg></button></div>
 
-<script src="js/main.js?v=20261229"></script>
+<script src="js/main.js?v=20261229b"></script>
 </body>
 </html>

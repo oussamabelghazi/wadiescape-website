@@ -25,8 +25,10 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=20261229">
-<link rel="stylesheet" href="/css/v2.css?v=20261229">
+<link rel="preload" as="image" href="/assets/images/oman/oman-grand-mosque-m.webp" media="(max-width: 440px) and (orientation: portrait)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/images/oman/oman-grand-mosque.webp" media="not all and (max-width: 440px) and (orientation: portrait)" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css?v=20261229b">
+<link rel="stylesheet" href="/css/v2.css?v=20261229b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -113,7 +115,7 @@
 
 <main>
 
-  <section class="page-hero has-photo" style="--hero-bg:url('/assets/images/oman/oman-grand-mosque.webp')">
+  <section class="page-hero has-photo" style="--hero-bg:url('/assets/images/oman/oman-grand-mosque.webp');--hero-bg-m:url('/assets/images/oman/oman-grand-mosque-m.webp')">
     <div class="container">
       <span class="eyebrow">Sample itinerary</span>
       <h1>Muscat Escape: 4 days in Oman's capital</h1>
@@ -123,7 +125,7 @@
 
   <section class="section-tight">
     <div class="container" style="max-width:760px;">
-      <img class="ph-wide" src="assets/images/package-muscat-escape.webp" alt="Sultan Qaboos Grand Mosque in Muscat" loading="lazy">
+      <img class="ph-wide" src="assets/images/package-muscat-escape.webp" srcset="assets/images/package-muscat-escape-md.webp 1280w, assets/images/package-muscat-escape.webp 1920w" sizes="(max-width: 800px) 100vw, 600px" alt="Sultan Qaboos Grand Mosque in Muscat" loading="lazy">
       <div style="height:24px;"></div>
 
       <p><strong>4 days / 3 nights · From €1,350 per person, twin-share, land only · Stay: Grand Hyatt Muscat (5★, Shatti Al Qurum)</strong></p>
@@ -134,28 +136,28 @@
 
       <p>Your driver meets you in the arrivals hall and takes you to the Grand Hyatt Muscat, right on the beach of Shatti Al Qurum. Unwind by the pool, walk along the sand at sunset, then dinner at the hotel or in one of the seafront restaurants nearby. The Royal Opera House Muscat, a few minutes away, is worth a look when it is lit up at night.</p>
 
-      <img class="ph-wide" src="assets/images/oman/hotel-grand-hyatt-muscat-pool-sm.webp" srcset="assets/images/oman/hotel-grand-hyatt-muscat-pool-sm.webp 1600w, assets/images/oman/hotel-grand-hyatt-muscat-pool.webp 2560w" sizes="(max-width: 800px) 100vw, 760px" alt="The pool and gardens of the Grand Hyatt Muscat, Shatti Al Qurum" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/hotel-grand-hyatt-muscat-pool-sm.webp" srcset="assets/images/oman/hotel-grand-hyatt-muscat-pool-md.webp 1280w, assets/images/oman/hotel-grand-hyatt-muscat-pool-sm.webp 1600w, assets/images/oman/hotel-grand-hyatt-muscat-pool.webp 2560w" sizes="(max-width: 800px) 100vw, 760px" alt="The pool and gardens of the Grand Hyatt Muscat, Shatti Al Qurum" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 2: Muscat city tour</h2>
 
       <p>Early risers can start at dawn at the Mutrah fish market, when the boats come in. Then on to the Sultan Qaboos Grand Mosque (open to visitors in the morning, except Fridays): its marble courtyards, the hand-woven Persian carpet of the prayer hall and its huge crystal chandelier. Shoulders and legs must be covered, and women wear a headscarf; we tell you what to pack. Then the Mutrah Corniche and its souq, a maze of lanes scented with frankincense, with silver jewellery, khanjar daggers and Omani halwa. Ride the new Muttrah cable car for the view over the bay and the old port. End in Old Muscat, between Al Alam Palace and the Jalali and Mirani forts, with Bait Al Zubair or the National Museum for the story of Oman. Our <a href="muscat-things-to-do">things to do in Muscat</a> guide has the details.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-muttrah-cable-car-sm.webp" srcset="assets/images/oman/oman-muttrah-cable-car-sm.webp 1600w, assets/images/oman/oman-muttrah-cable-car.webp 1920w" sizes="(max-width: 800px) 100vw, 760px" alt="A Muttrah Teleferik cabin above the bay of Mutrah, Muscat" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-muttrah-cable-car-sm.webp" srcset="assets/images/oman/oman-muttrah-cable-car-md.webp 1280w, assets/images/oman/oman-muttrah-cable-car-sm.webp 1600w, assets/images/oman/oman-muttrah-cable-car.webp 1920w" sizes="(max-width: 800px) 100vw, 760px" alt="A Muttrah Teleferik cabin above the bay of Mutrah, Muscat" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 3: dolphin watching and snorkeling cruise</h2>
 
       <p>Out on the water in the morning, about three hours along the cliffs of the Muscat coast, looking for the dolphins that often swim alongside the boat. Snorkel stop in a calm cove with clear water and reef fish. Afternoon free: the pool, the beach or the souq again. On request, swap for a full day at the Daymaniyat Islands nature reserve, known for its snorkeling and sea turtles.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-musandam-dolphins-sm.webp" srcset="assets/images/oman/oman-musandam-dolphins-sm.webp 900w, assets/images/oman/oman-musandam-dolphins.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Dolphins swimming beside a boat in Omani waters" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-musandam-dolphins-sm.webp" srcset="assets/images/oman/oman-musandam-dolphins-sm.webp 900w, assets/images/oman/oman-musandam-dolphins-md.webp 1280w, assets/images/oman/oman-musandam-dolphins.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Dolphins swimming beside a boat in Omani waters" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 4: free leisure day</h2>
 
       <p>A day just for you. Ideas: an easy hike in the hills behind Muscat with a local guide, a hammam and spa, Snow Oman at the Mall of Oman (real snow, a surprise in Arabia), a half day to the turquoise Bimmah Sinkhole, a free guided visit of the Amouage perfume factory (Sunday to Thursday), on a Friday an early trip to the famous Nizwa souq and its livestock market, or time at the souq for gifts and frankincense. Tell us what tempts you and we arrange it. Depending on your flight, this day can also be your departure day.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-bimmah-sinkhole-sm.webp" srcset="assets/images/oman/oman-bimmah-sinkhole-sm.webp 1600w, assets/images/oman/oman-bimmah-sinkhole.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Swimmers in the turquoise water of the Bimmah Sinkhole" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-bimmah-sinkhole-sm.webp" srcset="assets/images/oman/oman-bimmah-sinkhole-md.webp 1280w, assets/images/oman/oman-bimmah-sinkhole-sm.webp 1600w, assets/images/oman/oman-bimmah-sinkhole.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Swimmers in the turquoise water of the Bimmah Sinkhole" loading="lazy">
       <div style="height:20px;"></div>
 
       <p><em>This is an indicative day-by-day plan. We adjust the order, the pace and the hotels to your flights, your season and your interests, and confirm availability in your quote.</em></p>
@@ -194,7 +196,7 @@
     </div>
   </section>
 
-  <section class="band-teal cta-final has-photo" style="--cta-bg:url('/assets/images/oman/oman-desert-camp.webp')">
+  <section class="band-teal cta-final has-photo" style="--cta-bg:url('/assets/images/oman/oman-desert-camp.webp');--cta-bg-m:url('/assets/images/oman/oman-desert-camp-m.webp')">
     <div class="container">
       <h2>Want to see Muscat with us?</h2>
       <p>Tell us your dates and we will turn this plan into your trip.</p>
@@ -240,6 +242,6 @@
 
 <div class="wa-widget"><div class="wa-menu" id="wa-menu" hidden><p class="wa-menu-title">Chat with us on WhatsApp<small>Choose your language</small></p><a class="wa-option" href="https://wa.me/33745255947?text=Hello%20Wadi%20Escape%2C%20I%27d%20like%20to%20plan%20a%20trip%20to%20Oman." target="_blank" rel="noopener"><span class="wa-flags"><svg class="wa-flag" viewBox="0 0 3 2" width="20" height="14" aria-hidden="true" focusable="false"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg><svg class="wa-flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7"/></svg></span><span><strong>Français · English</strong><small>+33 7 45 25 59 47</small></span></a><a class="wa-option" href="https://wa.me/96898866945?text=Hello%20Wadi%20Escape%2C%20I%27d%20like%20to%20plan%20a%20trip%20to%20Oman." target="_blank" rel="noopener"><span class="wa-flags"><svg class="wa-flag" viewBox="0 0 6 3" width="20" height="14" aria-hidden="true" focusable="false"><rect width="6" height="3" fill="#DB161B"/><rect x="1.5" width="4.5" height="1" fill="#fff"/><rect x="1.5" y="2" width="4.5" height="1" fill="#008000"/></svg><svg class="wa-flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7"/></svg></span><span><strong>English · <span lang="ar">العربية</span></strong><small>+968 9886 6945</small></span></a></div><button class="wa-float" type="button" aria-expanded="false" aria-controls="wa-menu" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp" data-close="Close"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-4.9A9 9 0 1 1 8.1 19.4L3 21z"/><path d="M9.2 8.2c.2 2.5 3.6 5.8 6.3 6.1l1.1-1.3-2.1-1-.9.7c-.9-.4-2-1.5-2.4-2.4l.7-.9-1-2.1-1.7.9z" fill="currentColor" stroke="none"/></svg></button></div>
 
-<script src="js/main.js?v=20261229"></script>
+<script src="js/main.js?v=20261229b"></script>
 </body>
 </html>

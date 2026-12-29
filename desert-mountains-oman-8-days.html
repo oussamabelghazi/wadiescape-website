@@ -25,8 +25,10 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=20261229">
-<link rel="stylesheet" href="/css/v2.css?v=20261229">
+<link rel="preload" as="image" href="/assets/images/oman/oman-jebel-shams-canyon-m.webp" media="(max-width: 440px) and (orientation: portrait)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/images/oman/oman-jebel-shams-canyon.webp" media="not all and (max-width: 440px) and (orientation: portrait)" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css?v=20261229b">
+<link rel="stylesheet" href="/css/v2.css?v=20261229b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -113,7 +115,7 @@
 
 <main>
 
-  <section class="page-hero has-photo" style="--hero-bg:url('/assets/images/oman/oman-jebel-shams-canyon.webp')">
+  <section class="page-hero has-photo" style="--hero-bg:url('/assets/images/oman/oman-jebel-shams-canyon.webp');--hero-bg-m:url('/assets/images/oman/oman-jebel-shams-canyon-m.webp')">
     <div class="container">
       <span class="eyebrow">Sample itinerary</span>
       <h1>Desert & Mountains Adventure: 8 days in Oman</h1>
@@ -123,7 +125,7 @@
 
   <section class="section-tight">
     <div class="container" style="max-width:760px;">
-      <img class="ph-wide" src="assets/images/package-desert-mountains.webp" alt="Dramatic mountain canyon in Oman&#x27;s interior" loading="lazy">
+      <img class="ph-wide" src="assets/images/package-desert-mountains.webp" srcset="assets/images/package-desert-mountains-md.webp 1280w, assets/images/package-desert-mountains.webp 1920w" sizes="(max-width: 800px) 100vw, 600px" alt="Dramatic mountain canyon in Oman&#x27;s interior" loading="lazy">
       <div style="height:24px;"></div>
 
       <p><strong>8 days / 7 nights · From €2,900 per person, twin-share, land only · Stay: voco Muscat Al Mouj, IntercityHotel Nizwa, a mountain resort of your choice on Jebel Akhdar and a desert camp or resort in the Wahiba Sands</strong></p>
@@ -134,56 +136,56 @@
 
       <p>Your driver meets you at the airport and takes you to the voco Muscat Al Mouj, by the marina. A relaxed first evening by the sea.</p>
 
-      <img class="ph-wide" src="assets/images/oman/hotel-voco-al-mouj-lounge-sm.webp" srcset="assets/images/oman/hotel-voco-al-mouj-lounge-sm.webp 1600w, assets/images/oman/hotel-voco-al-mouj-lounge.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="The seafront lounge of the voco Muscat Al Mouj at dusk" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/hotel-voco-al-mouj-lounge-sm.webp" srcset="assets/images/oman/hotel-voco-al-mouj-lounge-md.webp 1280w, assets/images/oman/hotel-voco-al-mouj-lounge-sm.webp 1600w, assets/images/oman/hotel-voco-al-mouj-lounge.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="The seafront lounge of the voco Muscat Al Mouj at dusk" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 2: Muscat city</h2>
 
       <p>The Sultan Qaboos Grand Mosque in the morning (closed to visitors on Fridays), the Mutrah Corniche and its souq, Old Muscat and Al Alam Palace. Then a guided visit of the Amouage perfume factory (free, Sunday to Thursday), home of Oman's most famous fragrance house, where you discover how frankincense and rose are blended into perfume. Details in our <a href="muscat-things-to-do">Muscat guide</a>.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-grand-mosque-sm.webp" srcset="assets/images/oman/oman-grand-mosque-sm.webp 900w, assets/images/oman/oman-grand-mosque.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="The courtyard and minaret of the Sultan Qaboos Grand Mosque" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-grand-mosque-sm.webp" srcset="assets/images/oman/oman-grand-mosque-sm.webp 900w, assets/images/oman/oman-grand-mosque-md.webp 1280w, assets/images/oman/oman-grand-mosque.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="The courtyard and minaret of the Sultan Qaboos Grand Mosque" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 3: Nizwa heritage tour</h2>
 
       <p>Inland to <a href="nizwa-guide">Nizwa</a>, the old capital of the interior. Climb the great round tower of Nizwa Fort for the view over the palm groves, then wander the famous Nizwa souq for pottery, silver and dates, with a break for kahwa, the cardamom coffee served with dates (on Friday mornings, the lively livestock market). Afternoon at Jabreen Castle and its painted ceilings, and at Bahla Fort, a UNESCO World Heritage Site, with a stop at a halwa factory to taste the Omani sweet straight from the pot. Overnight at the IntercityHotel Nizwa.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-nizwa-fort-guards-sm.webp" srcset="assets/images/oman/oman-nizwa-fort-guards-sm.webp 900w, assets/images/oman/oman-nizwa-fort-guards.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Traditional welcome in the courtyard of Nizwa Fort" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-nizwa-fort-guards-sm.webp" srcset="assets/images/oman/oman-nizwa-fort-guards-sm.webp 900w, assets/images/oman/oman-nizwa-fort-guards-md.webp 1280w, assets/images/oman/oman-nizwa-fort-guards.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Traditional welcome in the courtyard of Nizwa Fort" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 4: up to Jebel Akhdar</h2>
 
       <p>Up to Oman's Green Mountain by 4x4 (the road above the checkpoint is 4x4 only), at around 2,000 metres. Walk among terraced villages clinging to the cliffs, irrigated by ancient falaj channels, with pomegranate and walnut trees and, in spring, the rose terraces used for rose water. Sunset from a canyon viewpoint, then a night in a mountain resort chosen with you, such as the Hotel Indigo Jabal Akhdar Resort &amp; Spa or the dusitD2 Naseem Resort. See our <a href="jabal-akhdar-guide">Jebel Akhdar guide</a>. Prefer the wildest views? We can swap this day for <a href="jebel-shams-guide">Jebel Shams</a>, Oman's highest mountain, with the Balcony Walk along the rim of its canyon and a night in a mountain lodge.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-misfat-al-abriyeen-sm.webp" srcset="assets/images/oman/oman-misfat-al-abriyeen-sm.webp 1600w, assets/images/oman/oman-misfat-al-abriyeen.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Palm groves and a falaj channel in the terraced village of Misfat al Abriyeen, Hajar mountains" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-misfat-al-abriyeen-sm.webp" srcset="assets/images/oman/oman-misfat-al-abriyeen-md.webp 1280w, assets/images/oman/oman-misfat-al-abriyeen-sm.webp 1600w, assets/images/oman/oman-misfat-al-abriyeen.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Palm groves and a falaj channel in the terraced village of Misfat al Abriyeen, Hajar mountains" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 5: Jebel Akhdar, then the desert</h2>
 
       <p>A last morning in the cool mountain air, then the road to the Wahiba Sands. Your 4x4 takes you over the dunes to your camp or desert resort: camels, sunset from the top of a dune, Bedouin music, a barbecue dinner and a sky full of stars.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-camel-wahiba-sm.webp" srcset="assets/images/oman/oman-camel-wahiba-sm.webp 1600w, assets/images/oman/oman-camel-wahiba.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="A camel crossing the dunes of the Wahiba Sands" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-camel-wahiba-sm.webp" srcset="assets/images/oman/oman-camel-wahiba-md.webp 1280w, assets/images/oman/oman-camel-wahiba-sm.webp 1600w, assets/images/oman/oman-camel-wahiba.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="A camel crossing the dunes of the Wahiba Sands" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 6: dunes at sunrise, back to Muscat</h2>
 
       <p>Sunrise over the dunes, then breakfast at the camp. On request, a short camel ride or a swim in the green pools of Wadi Bani Khalid on the way back. The drive to Muscat takes about two to three hours from the edge of the desert.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-wahiba-dunes-sm.webp" srcset="assets/images/oman/oman-wahiba-dunes-sm.webp 900w, assets/images/oman/oman-wahiba-dunes.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Golden dunes of the Wahiba Sands" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-wahiba-dunes-sm.webp" srcset="assets/images/oman/oman-wahiba-dunes-sm.webp 900w, assets/images/oman/oman-wahiba-dunes-md.webp 1280w, assets/images/oman/oman-wahiba-dunes.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Golden dunes of the Wahiba Sands" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 7: dolphin cruise</h2>
 
       <p>A morning cruise along the Muscat coast looking for dolphins, with time to snorkel in a calm cove. The afternoon is free: souq, spa or the beach.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-musandam-dolphins-sm.webp" srcset="assets/images/oman/oman-musandam-dolphins-sm.webp 900w, assets/images/oman/oman-musandam-dolphins.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Dolphins swimming beside a boat in Omani waters" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-musandam-dolphins-sm.webp" srcset="assets/images/oman/oman-musandam-dolphins-sm.webp 900w, assets/images/oman/oman-musandam-dolphins-md.webp 1280w, assets/images/oman/oman-musandam-dolphins.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Dolphins swimming beside a boat in Omani waters" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Day 8: departure</h2>
 
       <p>Airport transfer for your flight home.</p>
 
-      <img class="ph-wide" src="assets/images/oman/oman-frankincense-burners-sm.webp" srcset="assets/images/oman/oman-frankincense-burners-sm.webp 900w, assets/images/oman/oman-frankincense-burners.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Clay frankincense burners in the souq" loading="lazy">
+      <img class="ph-wide" src="assets/images/oman/oman-frankincense-burners-sm.webp" srcset="assets/images/oman/oman-frankincense-burners-sm.webp 900w, assets/images/oman/oman-frankincense-burners-md.webp 1280w, assets/images/oman/oman-frankincense-burners.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Clay frankincense burners in the souq" loading="lazy">
       <div style="height:20px;"></div>
 
       <p><em>This is an indicative day-by-day plan. We adjust the order, the pace and the hotels to your flights, your season and your interests, and confirm availability in your quote.</em></p>
@@ -222,7 +224,7 @@
     </div>
   </section>
 
-  <section class="band-teal cta-final has-photo" style="--cta-bg:url('/assets/images/oman/oman-desert-camp.webp')">
+  <section class="band-teal cta-final has-photo" style="--cta-bg:url('/assets/images/oman/oman-desert-camp.webp');--cta-bg-m:url('/assets/images/oman/oman-desert-camp-m.webp')">
     <div class="container">
       <h2>Ready for the mountains and the dunes?</h2>
       <p>Tell us when you are travelling and we will build this route around you.</p>
@@ -268,6 +270,6 @@
 
 <div class="wa-widget"><div class="wa-menu" id="wa-menu" hidden><p class="wa-menu-title">Chat with us on WhatsApp<small>Choose your language</small></p><a class="wa-option" href="https://wa.me/33745255947?text=Hello%20Wadi%20Escape%2C%20I%27d%20like%20to%20plan%20a%20trip%20to%20Oman." target="_blank" rel="noopener"><span class="wa-flags"><svg class="wa-flag" viewBox="0 0 3 2" width="20" height="14" aria-hidden="true" focusable="false"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg><svg class="wa-flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7"/></svg></span><span><strong>Français · English</strong><small>+33 7 45 25 59 47</small></span></a><a class="wa-option" href="https://wa.me/96898866945?text=Hello%20Wadi%20Escape%2C%20I%27d%20like%20to%20plan%20a%20trip%20to%20Oman." target="_blank" rel="noopener"><span class="wa-flags"><svg class="wa-flag" viewBox="0 0 6 3" width="20" height="14" aria-hidden="true" focusable="false"><rect width="6" height="3" fill="#DB161B"/><rect x="1.5" width="4.5" height="1" fill="#fff"/><rect x="1.5" y="2" width="4.5" height="1" fill="#008000"/></svg><svg class="wa-flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7"/></svg></span><span><strong>English · <span lang="ar">العربية</span></strong><small>+968 9886 6945</small></span></a></div><button class="wa-float" type="button" aria-expanded="false" aria-controls="wa-menu" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp" data-close="Close"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-4.9A9 9 0 1 1 8.1 19.4L3 21z"/><path d="M9.2 8.2c.2 2.5 3.6 5.8 6.3 6.1l1.1-1.3-2.1-1-.9.7c-.9-.4-2-1.5-2.4-2.4l.7-.9-1-2.1-1.7.9z" fill="currentColor" stroke="none"/></svg></button></div>
 
-<script src="js/main.js?v=20261229"></script>
+<script src="js/main.js?v=20261229b"></script>
 </body>
 </html>

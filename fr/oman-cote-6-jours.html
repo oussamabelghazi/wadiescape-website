@@ -25,8 +25,10 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/style.css?v=20261229">
-<link rel="stylesheet" href="/css/v2.css?v=20261229">
+<link rel="preload" as="image" href="/assets/images/oman/oman-muscat-coast-m.webp" media="(max-width: 440px) and (orientation: portrait)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/images/oman/oman-muscat-coast.webp" media="not all and (max-width: 440px) and (orientation: portrait)" fetchpriority="high">
+<link rel="stylesheet" href="../css/style.css?v=20261229b">
+<link rel="stylesheet" href="/css/v2.css?v=20261229b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -113,7 +115,7 @@
 
 <main>
 
-  <section class="page-hero has-photo" style="--hero-bg:url('/assets/images/oman/oman-muscat-coast.webp')">
+  <section class="page-hero has-photo" style="--hero-bg:url('/assets/images/oman/oman-muscat-coast.webp');--hero-bg-m:url('/assets/images/oman/oman-muscat-coast-m.webp')">
     <div class="container">
       <span class="eyebrow">Itinéraire type</span>
       <h1>Côte d'Oman : 6 jours de Mascate à la côte</h1>
@@ -123,7 +125,7 @@
 
   <section class="section-tight">
     <div class="container" style="max-width:760px;">
-      <img class="ph-wide" src="../assets/images/package-coast-explorer.webp" alt="Dhow traditionnel naviguant le long de la côte montagneuse d&#x27;Oman" loading="lazy">
+      <img class="ph-wide" src="../assets/images/package-coast-explorer.webp" srcset="../assets/images/package-coast-explorer-md.webp 1280w, ../assets/images/package-coast-explorer.webp 1920w" sizes="(max-width: 800px) 100vw, 600px" alt="Dhow traditionnel naviguant le long de la côte montagneuse d&#x27;Oman" loading="lazy">
       <div style="height:24px;"></div>
 
       <p><strong>6 jours / 5 nuits · À partir de 2 050 € par personne, en chambre double, hors vols · Hôtels : voco Muscat Al Mouj (ou W Muscat ou The St. Regis Al Mouj pour passer au 5 étoiles), puis Sifawy Boutique Hotel à Jebel Sifah</strong></p>
@@ -134,42 +136,42 @@
 
       <p>Votre chauffeur vous attend à l'aéroport et vous conduit au voco Muscat Al Mouj, dans le quartier de la marina d'Al Mouj. Balade du soir sur la promenade de la marina et dîner au bord de l'eau.</p>
 
-      <img class="ph-wide" src="../assets/images/oman/hotel-voco-al-mouj-terrace-sm.webp" srcset="../assets/images/oman/hotel-voco-al-mouj-terrace-sm.webp 1600w, ../assets/images/oman/hotel-voco-al-mouj-terrace.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Terrasse face à la mer au coucher du soleil, au voco Muscat Al Mouj" loading="lazy">
+      <img class="ph-wide" src="../assets/images/oman/hotel-voco-al-mouj-terrace-sm.webp" srcset="../assets/images/oman/hotel-voco-al-mouj-terrace-md.webp 1280w, ../assets/images/oman/hotel-voco-al-mouj-terrace-sm.webp 1600w, ../assets/images/oman/hotel-voco-al-mouj-terrace.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Terrasse face à la mer au coucher du soleil, au voco Muscat Al Mouj" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Jour 2 : la ville de Mascate</h2>
 
       <p>La Grande Mosquée Sultan Qaboos le matin (ouverte aux visiteurs sauf le vendredi), puis la corniche de Mutrah et son souk parfumé à l'encens, et le vieux Mascate autour du palais Al Alam. L'après-midi, le nouveau jardin botanique d'Oman, aux portes de la ville : les paysages omanais recréés de la montagne au désert, avec leurs plantes, et une immense serre en verre. Voir notre <a href="que-faire-a-mascate">guide de Mascate</a>.</p>
 
-      <img class="ph-wide" src="../assets/images/oman/oman-botanic-garden-sm.webp" srcset="../assets/images/oman/oman-botanic-garden-sm.webp 1600w, ../assets/images/oman/oman-botanic-garden.webp 2200w" sizes="(max-width: 800px) 100vw, 760px" alt="La grande serre du jardin botanique d'Oman, devant les montagnes du Hajar" loading="lazy">
+      <img class="ph-wide" src="../assets/images/oman/oman-botanic-garden-sm.webp" srcset="../assets/images/oman/oman-botanic-garden-md.webp 1280w, ../assets/images/oman/oman-botanic-garden-sm.webp 1600w, ../assets/images/oman/oman-botanic-garden.webp 2200w" sizes="(max-width: 800px) 100vw, 760px" alt="La grande serre du jardin botanique d'Oman, devant les montagnes du Hajar" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Jour 3 : croisière dauphins et Bandar Al Khairan</h2>
 
       <p>Le matin, sortie en bateau le long des falaises à la recherche des dauphins, puis les criques tranquilles de Bandar Al Khairan, un dédale de baies rocheuses et de petites plages au sud de Mascate : baignade, snorkeling et pique-nique à bord. Pour plus de sensations, ajoutez jet-ski, wakeboard, ski nautique ou bouée tractée avec notre pilote local.</p>
 
-      <img class="ph-wide" src="../assets/images/oman/oman-wakeboard-10-sm.webp" srcset="../assets/images/oman/oman-wakeboard-10-sm.webp 900w, ../assets/images/oman/oman-wakeboard-10.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Wakeboard entre les montagnes sur la côte près de Mascate" loading="lazy">
+      <img class="ph-wide" src="../assets/images/oman/oman-wakeboard-10-sm.webp" srcset="../assets/images/oman/oman-wakeboard-10-sm.webp 900w, ../assets/images/oman/oman-wakeboard-10-md.webp 1280w, ../assets/images/oman/oman-wakeboard-10.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Wakeboard entre les montagnes sur la côte près de Mascate" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Jour 4 : la route de la côte</h2>
 
       <p>Une journée complète sur la route côtière vers Sour. Premier arrêt, le gouffre de Bimmah, une piscine d'eau turquoise au cœur du calcaire où l'on peut se baigner. Puis le <a href="guide-wadi-shab">Wadi Shab</a> : courte traversée en bateau, environ 45 minutes de marche entre palmiers et parois du canyon, puis des bassins verts où l'on nage jusqu'à une grotte cachée et sa petite cascade. À Sour, un chantier traditionnel où l'on construit encore des boutres en bois. Nuit au Sifawy Boutique Hotel, à Jebel Sifah, un resort de marina face à la mer.</p>
 
-      <img class="ph-wide" src="../assets/images/oman/oman-wadi-canyon-pools-sm.webp" srcset="../assets/images/oman/oman-wadi-canyon-pools-sm.webp 1600w, ../assets/images/oman/oman-wadi-canyon-pools.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Bassins turquoise au fond d'un canyon étroit des montagnes du Hajar" loading="lazy">
+      <img class="ph-wide" src="../assets/images/oman/oman-wadi-canyon-pools-sm.webp" srcset="../assets/images/oman/oman-wadi-canyon-pools-md.webp 1280w, ../assets/images/oman/oman-wadi-canyon-pools-sm.webp 1600w, ../assets/images/oman/oman-wadi-canyon-pools.webp 3840w" sizes="(max-width: 800px) 100vw, 760px" alt="Bassins turquoise au fond d'un canyon étroit des montagnes du Hajar" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Jour 5 : Jebel Sifah à votre rythme</h2>
 
       <p>Une journée au ralenti face à la mer. Longues plages de sable, eau claire, marina, golf, kayak ou paddle, et déjeuner les pieds dans le sable, par exemple au Dunes Beach Club. Pour finir, le coucher du soleil sur les montagnes qui plongent dans la mer.</p>
 
-      <img class="ph-wide" src="../assets/images/oman/oman-dunes-beach-club-sm.webp" srcset="../assets/images/oman/oman-dunes-beach-club-sm.webp 1600w, ../assets/images/oman/oman-dunes-beach-club.webp 1920w" sizes="(max-width: 800px) 100vw, 760px" alt="Le Dunes Beach Club sur la plage de Jebel Sifah" loading="lazy">
+      <img class="ph-wide" src="../assets/images/oman/oman-dunes-beach-club-sm.webp" srcset="../assets/images/oman/oman-dunes-beach-club-md.webp 1280w, ../assets/images/oman/oman-dunes-beach-club-sm.webp 1600w, ../assets/images/oman/oman-dunes-beach-club.webp 1920w" sizes="(max-width: 800px) 100vw, 760px" alt="Le Dunes Beach Club sur la plage de Jebel Sifah" loading="lazy">
       <div style="height:20px;"></div>
 
       <h2>Jour 6 : retour et départ</h2>
 
       <p>Retour à Mascate, environ une heure de route, avec un dernier arrêt au souk pour l'encens et les souvenirs, ou à l'usine de parfums Amouage près de l'aéroport (du dimanche au jeudi), si votre vol le permet.</p>
 
-      <img class="ph-wide" src="../assets/images/oman/oman-mutrah-balconies-sm.webp" srcset="../assets/images/oman/oman-mutrah-balconies-sm.webp 900w, ../assets/images/oman/oman-mutrah-balconies.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Balcons en bois sculpté des vieilles maisons de Mutrah" loading="lazy">
+      <img class="ph-wide" src="../assets/images/oman/oman-mutrah-balconies-sm.webp" srcset="../assets/images/oman/oman-mutrah-balconies-sm.webp 900w, ../assets/images/oman/oman-mutrah-balconies-md.webp 1280w, ../assets/images/oman/oman-mutrah-balconies.webp 2000w" sizes="(max-width: 800px) 100vw, 760px" alt="Balcons en bois sculpté des vieilles maisons de Mutrah" loading="lazy">
       <div style="height:20px;"></div>
 
       <p><em>Ce programme est donné à titre indicatif. Nous adaptons l'ordre, le rythme et les hôtels à vos vols, à la saison et à vos envies, et nous confirmons les disponibilités dans votre devis.</em></p>
@@ -208,7 +210,7 @@
     </div>
   </section>
 
-  <section class="band-teal cta-final has-photo" style="--cta-bg:url('/assets/images/oman/oman-desert-camp.webp')">
+  <section class="band-teal cta-final has-photo" style="--cta-bg:url('/assets/images/oman/oman-desert-camp.webp');--cta-bg-m:url('/assets/images/oman/oman-desert-camp-m.webp')">
     <div class="container">
       <h2>Envie de la côte omanaise ?</h2>
       <p>Envoyez-nous vos dates et nous construirons l'itinéraire côtier autour de vous.</p>
@@ -254,6 +256,6 @@
 
 <div class="wa-widget"><div class="wa-menu" id="wa-menu" hidden><p class="wa-menu-title">Écrivez-nous sur WhatsApp<small>Choisissez votre langue</small></p><a class="wa-option" href="https://wa.me/33745255947?text=Bonjour%20Wadi%20Escape%2C%20je%20souhaite%20pr%C3%A9parer%20un%20voyage%20%C3%A0%20Oman." target="_blank" rel="noopener"><span class="wa-flags"><svg class="wa-flag" viewBox="0 0 3 2" width="20" height="14" aria-hidden="true" focusable="false"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg><svg class="wa-flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7"/></svg></span><span><strong>Français · English</strong><small>+33 7 45 25 59 47</small></span></a><a class="wa-option" href="https://wa.me/96898866945?text=Hello%20Wadi%20Escape%2C%20I%27d%20like%20to%20plan%20a%20trip%20to%20Oman." target="_blank" rel="noopener"><span class="wa-flags"><svg class="wa-flag" viewBox="0 0 6 3" width="20" height="14" aria-hidden="true" focusable="false"><rect width="6" height="3" fill="#DB161B"/><rect x="1.5" width="4.5" height="1" fill="#fff"/><rect x="1.5" y="2" width="4.5" height="1" fill="#008000"/></svg><svg class="wa-flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7"/></svg></span><span><strong>English · <span lang="ar">العربية</span></strong><small>+968 9886 6945</small></span></a></div><button class="wa-float" type="button" aria-expanded="false" aria-controls="wa-menu" aria-label="Nous écrire sur WhatsApp" title="Nous écrire sur WhatsApp" data-close="Fermer"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-4.9A9 9 0 1 1 8.1 19.4L3 21z"/><path d="M9.2 8.2c.2 2.5 3.6 5.8 6.3 6.1l1.1-1.3-2.1-1-.9.7c-.9-.4-2-1.5-2.4-2.4l.7-.9-1-2.1-1.7.9z" fill="currentColor" stroke="none"/></svg></button></div>
 
-<script src="../js/main.js?v=20261229"></script>
+<script src="../js/main.js?v=20261229b"></script>
 </body>
 </html>
