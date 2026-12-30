@@ -69,7 +69,7 @@
     <div class="container" style="max-width:920px;">
       <div class="form-card">
 
-        <form name="quote-request-fr" method="POST" action="https://api.web3forms.com/submit" data-redirect="/fr/merci" data-error="Désolé, une erreur s'est produite. Merci de réessayer ou de nous écrire directement.">
+        <form name="quote-request-fr" method="POST" action="https://api.web3forms.com/submit" data-direct="/api/devis" data-redirect="/fr/merci" data-error="Désolé, une erreur s'est produite. Merci de réessayer ou de nous écrire directement.">
           <input type="hidden" name="access_key" value="9f862d77-b3e5-4f6f-89d4-498b51c2ecf1" />
           <input type="hidden" name="subject" value="Nouvelle demande de devis - Wadi Escape (FR)" />
           <input type="hidden" name="from_name" value="Wadi Escape - site web" />
@@ -86,45 +86,45 @@
             </div>
             <div class="form-field">
               <label for="phone">Téléphone <span style="font-weight:400;color:var(--ink-soft);">(facultatif)</span></label>
-              <input type="tel" id="phone" name="phone">
+              <input type="tel" id="phone" name="Téléphone">
             </div>
             <div class="form-field">
               <label for="dates">Dates de voyage <span style="font-weight:400;color:var(--ink-soft);">(approximatives, c'est très bien)</span></label>
-              <input type="text" id="dates" name="dates" placeholder="ex. mi-octobre 2027">
+              <input type="text" id="dates" name="Dates du voyage" placeholder="ex. mi-octobre 2027">
             </div>
             <div class="form-field">
               <label for="travelers">Nombre de voyageurs *</label>
-              <input type="number" id="travelers" name="travelers" min="1" required>
+              <input type="number" id="travelers" name="Nombre de voyageurs" min="1" required>
             </div>
             <div class="form-field">
               <label for="budget">Budget approximatif</label>
-              <input type="text" id="budget" name="budget" placeholder="ex. 2 000 € par personne">
+              <input type="text" id="budget" name="Budget" placeholder="ex. 2 000 € par personne">
             </div>
             <div class="form-field full">
               <label for="package">Circuit qui vous intéresse</label>
-              <select id="package" name="package">
+              <select id="package" name="Circuit souhaité">
                 <option value="">Choisir…</option>
-                <option value="muscat-escape">Escapade à Mascate (4J/3N)</option>
-                <option value="coast-explorer">Côte d'Oman (6J/5N)</option>
-                <option value="desert-mountains">Désert et montagnes (8J/7N)</option>
-                <option value="ultimate-oman">Oman complet (11J/10N)</option>
-                <option value="custom">Sur mesure</option>
+                <option value="Escapade à Mascate (4 jours)" data-slug="muscat-escape">Escapade à Mascate (4J/3N)</option>
+                <option value="Côte d'Oman (6 jours)" data-slug="coast-explorer">Côte d'Oman (6J/5N)</option>
+                <option value="Désert et montagnes (8 jours)" data-slug="desert-mountains">Désert et montagnes (8J/7N)</option>
+                <option value="Oman complet (11 jours)" data-slug="ultimate-oman">Oman complet (11J/10N)</option>
+                <option value="Sur mesure" data-slug="custom">Sur mesure</option>
               </select>
             </div>
             <div class="form-field full">
               <label for="heard_about_us">Comment nous avez-vous connus&nbsp;? <span style="font-weight:400;color:var(--ink-soft);">(facultatif)</span></label>
-              <select id="heard_about_us" name="heard_about_us">
+              <select id="heard_about_us" name="Nous a connus par">
                 <option value="">Choisir…</option>
                 <option value="Instagram">Instagram</option>
                 <option value="TikTok">TikTok</option>
-                <option value="Google search">Recherche Google</option>
-                <option value="Recommendation">Recommandation</option>
-                <option value="Other">Autre</option>
+                <option value="Recherche Google">Recherche Google</option>
+                <option value="Recommandation">Recommandation</option>
+                <option value="Autre">Autre</option>
               </select>
             </div>
             <div class="form-field full">
               <label for="excited">Qu'est-ce qui vous fait le plus envie ?</label>
-              <textarea id="excited" name="excited" placeholder="Plongée ? Désert ? Culture ? Dites-nous tout ce qui compte pour vous."></textarea>
+              <textarea id="excited" name="Ses envies" placeholder="Plongée ? Désert ? Culture ? Dites-nous tout ce qui compte pour vous."></textarea>
             </div>
           </div>
 
@@ -183,6 +183,6 @@
 
 <div class="wa-widget"><div class="wa-menu" id="wa-menu" hidden><p class="wa-menu-title">Écrivez-nous sur WhatsApp<small>Choisissez votre langue</small></p><a class="wa-option" href="https://wa.me/33745255947?text=Bonjour%20Wadi%20Escape%2C%20je%20souhaite%20pr%C3%A9parer%20un%20voyage%20%C3%A0%20Oman." target="_blank" rel="noopener"><span class="wa-flags"><svg class="wa-flag" viewBox="0 0 3 2" width="20" height="14" aria-hidden="true" focusable="false"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg><svg class="wa-flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7"/></svg></span><span><strong>Français · English</strong><small>+33 7 45 25 59 47</small></span></a><a class="wa-option" href="https://wa.me/96898866945?text=Hello%20Wadi%20Escape%2C%20I%27d%20like%20to%20plan%20a%20trip%20to%20Oman." target="_blank" rel="noopener"><span class="wa-flags"><svg class="wa-flag" viewBox="0 0 6 3" width="20" height="14" aria-hidden="true" focusable="false"><rect width="6" height="3" fill="#DB161B"/><rect x="1.5" width="4.5" height="1" fill="#fff"/><rect x="1.5" y="2" width="4.5" height="1" fill="#008000"/></svg><svg class="wa-flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7"/></svg></span><span><strong>English · <span lang="ar">العربية</span></strong><small>+968 9886 6945</small></span></a></div><button class="wa-float" type="button" aria-expanded="false" aria-controls="wa-menu" aria-label="Nous écrire sur WhatsApp" title="Nous écrire sur WhatsApp" data-close="Fermer"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-4.9A9 9 0 1 1 8.1 19.4L3 21z"/><path d="M9.2 8.2c.2 2.5 3.6 5.8 6.3 6.1l1.1-1.3-2.1-1-.9.7c-.9-.4-2-1.5-2.4-2.4l.7-.9-1-2.1-1.7.9z" fill="currentColor" stroke="none"/></svg></button></div>
 
-<script src="../js/main.js?v=20261229b"></script>
+<script src="../js/main.js?v=20261230"></script>
 </body>
 </html>

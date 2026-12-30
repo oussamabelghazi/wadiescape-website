@@ -37,7 +37,10 @@ document.addEventListener("DOMContentLoaded", function () {
   if (packageSelect) {
     var wanted = params.get("package");
     if (wanted) {
-      packageSelect.value = wanted.toLowerCase();
+      var match = Array.prototype.find.call(packageSelect.options, function (o) {
+        return o.getAttribute("data-slug") === wanted.toLowerCase();
+      });
+      if (match) match.selected = true;
     }
   }
 
@@ -51,19 +54,26 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 });
 
-// Contact forms: submit via fetch to Web3Forms, then go to the site's own thank-you page
+// Contact forms: submit via fetch, then go to the site's own thank-you page
 (function () {
   document.querySelectorAll('form[data-redirect]').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var btn = form.querySelector('button[type="submit"]');
       if (btn) btn.disabled = true;
-      fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
-        .then(function (r) { return r.json(); })
-        .then(function (d) {
-          if (d && d.success) { window.location.href = form.getAttribute('data-redirect'); }
-          else { throw new Error('failed'); }
-        })
+      var data = new FormData(form);
+      var send = function (url, signal) {
+        return fetch(url, { method: 'POST', headers: { Accept: 'application/json' }, body: data, signal: signal })
+          .then(function (r) { return r.json(); })
+          .then(function (d) { if (!d || !d.success) throw new Error('failed'); });
+      };
+      // Our own mail endpoint first (no spam filter in between), Web3Forms as a backup
+      var direct = form.getAttribute('data-direct');
+      var stop = window.AbortController ? new AbortController() : null;
+      var timer = stop && setTimeout(function () { stop.abort(); }, 10000);
+      (direct ? send(direct, stop ? stop.signal : undefined) : Promise.reject())
+        .catch(function () { return send(form.action); })
+        .then(function () { clearTimeout(timer); window.location.href = form.getAttribute('data-redirect'); })
         .catch(function () {
           if (btn) btn.disabled = false;
           window.alert(form.getAttribute('data-error'));
